@@ -1,0 +1,12 @@
+# Ignore everything
+/*
+
+# Except these files
+!index.html
+!style.css
+!README.md
+!.gitignore
+
+# And the images folder
+!images/
+!images/*

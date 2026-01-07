@@ -1,0 +1,7565 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    font-size: 14px;
+    color: #36393D;
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/plugins/yith-woocommerce-wishlist/assets/css/style.css ; media=all */
+@media all {
+    .yith-wcwl-add-to-wishlist .yith-wcwl-add-button {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .yith-wcwl-add-to-wishlist svg.yith-wcwl-icon-svg {
+        height: auto;
+        width: 25px;
+        color: var(--add-to-wishlist-icon-color, #000);
+    }
+
+    a.add_to_wishlist {
+        cursor: pointer;
+    }
+
+    .yith-wcwl-add-to-wishlist a.add_to_wishlist>.yith-wcwl-icon-svg {
+        vertical-align: bottom;
+    }
+
+    .yith-wcwl-add-to-wishlist {
+        margin-top: 10px;
+    }
+
+    .yith-wcwl-add-button a.add_to_wishlist {
+        margin: 0;
+        box-shadow: none;
+        text-shadow: none;
+    }
+
+    .yith-wcwl-add-button .add_to_wishlist svg.yith-wcwl-icon-svg {
+        margin-right: 5px;
+    }
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/inc/lib/woocommerce-shipping-progress-bar/shipping-progress-bar.css ; media=all */
+@media all {
+    #mini-cart ul li:last-child {
+        border-bottom: none;
+    }
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/uploads/sites/232/porto_styles/theme_css_vars.css ; media=all */
+@media all {
+    h2 {
+        --porto-h2-fw: 400;
+        --porto-h2-fs: 30px;
+        --porto-h2-lh: 40px;
+        --porto-h2-ls: normal;
+    }
+
+    h3 {
+        --porto-h3-fw: 400;
+        --porto-h3-fs: 25px;
+        --porto-h3-lh: 32px;
+        --porto-h3-ls: normal;
+    }
+
+    h4 {
+        --porto-h4-fw: 400;
+        --porto-h4-fs: 20px;
+        --porto-h4-lh: 27px;
+        --porto-h4-ls: normal;
+    }
+
+    #header .searchform {
+        --porto-searchform-border-color: #eeeeee;
+        --porto-searchform-text-color: #555555;
+    }
+
+    #header {
+        --porto-minicart-icon-color: #999999;
+    }
+
+    li.menu-item,
+    .sub-menu {
+        --porto-mainmenu-popup-text-color-regular: #777777;
+        --porto-mainmenu-popup-text-color-hover: #777777;
+    }
+
+    li.menu-item {
+        --porto-mainmenu-popup-text-hbg-color: #f4f4f4;
+        --porto-submenu-item-bbw: 0;
+        --porto-submenu-item-lrp: 15px;
+    }
+
+    .porto-posts-grid {
+        --porto-shop-add-links-color: #333333;
+        --porto-shop-add-links-bg-color: #ffffff;
+        --porto-shop-add-links-border-color: #dddddd;
+    }
+
+    .onhot {
+        --porto-hot-color: #62b959;
+        --porto-hot-color-inverse: #ffffff;
+    }
+
+    #header {
+        --porto-header-top-link-fw: 600;
+    }
+
+    @media (max-width:575px) {
+        h2 {
+            --porto-h2-fs: 27.8571px;
+            --porto-h2-lh: 33.3333px;
+        }
+
+        h3 {
+            --porto-h3-fs: 23.2143px;
+            --porto-h3-lh: 26.6667px;
+        }
+
+        h4 {
+            --porto-h4-fs: 18.5714px;
+            --porto-h4-lh: 22.5px;
+        }
+    }
+
+    #header .logo {
+        --porto-logo-mw: 129px;
+        --porto-sticky-logo-mw: 80px;
+    }
+
+    @media (min-width:1300px) {
+        #header .logo {
+            --porto-logo-mw: 129px;
+        }
+    }
+
+    @media (max-width:991px) {
+        #header .logo {
+            --porto-logo-mw: 110px;
+        }
+    }
+
+    @media (max-width:767px) {
+        #header .logo {
+            --porto-logo-mw: 100px;
+        }
+    }
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/uploads/sites/232/porto_styles/js_composer.css ; media=all */
+@media all {
+
+    .container-fluid:before,
+    .container-fluid:after,
+    .row:before,
+    .row:after,
+    .vc_row:before,
+    .vc_row:after {
+        content: " ";
+        display: table;
+    }
+
+    .container-fluid:after,
+    .row:after,
+    .vc_row:after {
+        clear: both;
+    }
+
+    .vc_column_container {
+        width: 100%;
+    }
+
+    .vc_row {
+        margin-left: -15px;
+        margin-right: -15px;
+    }
+
+    .wpb_text_column p:last-child,
+    .wpb_text_column *:last-child,
+    #content .wpb_text_column *:last-child {
+        margin-bottom: 0;
+    }
+
+    .wpb_content_element {
+        margin-bottom: 35px;
+    }
+
+    .wpb-content-wrapper {
+        margin: 0;
+        padding: 0;
+        border: none;
+        overflow: unset;
+        display: block;
+    }
+
+    .vc_row.vc_row-flex {
+        box-sizing: border-box;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-flex-wrap: wrap;
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    }
+
+    .vc_row.vc_row-flex>.vc_column_container {
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+    }
+
+    .vc_row.vc_row-flex>.vc_column_container>.vc_column-inner {
+        -webkit-box-flex: 1;
+        -webkit-flex-grow: 1;
+        -ms-flex-positive: 1;
+        flex-grow: 1;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+        -webkit-flex-direction: column;
+        -ms-flex-direction: column;
+        flex-direction: column;
+        z-index: 1;
+    }
+
+    @media (-ms-high-contrast:active),
+    (-ms-high-contrast:none) {
+        .vc_row.vc_row-flex>.vc_column_container>.vc_column-inner>* {
+            min-height: 1em;
+        }
+    }
+
+    .vc_row.vc_row-flex::before,
+    .vc_row.vc_row-flex::after {
+        display: none;
+    }
+
+    .vc_row.vc_row-o-equal-height>.vc_column_container {
+        -webkit-box-align: stretch;
+        -webkit-align-items: stretch;
+        -ms-flex-align: stretch;
+        align-items: stretch;
+    }
+
+    .vc_row.vc_row-o-content-bottom>.vc_column_container>.vc_column-inner {
+        -webkit-box-pack: end;
+        -webkit-justify-content: flex-end;
+        -ms-flex-pack: end;
+        justify-content: flex-end;
+    }
+
+    .vc_row.vc_row-o-content-bottom:not(.vc_row-o-equal-height)>.vc_column_container {
+        -webkit-box-align: end;
+        -webkit-align-items: flex-end;
+        -ms-flex-align: end;
+        align-items: flex-end;
+    }
+
+    .vc_row.vc_row-o-content-middle>.vc_column_container>.vc_column-inner {
+        -webkit-box-pack: center;
+        -webkit-justify-content: center;
+        -ms-flex-pack: center;
+        justify-content: center;
+    }
+
+    .vc_row.vc_row-o-content-middle:not(.vc_row-o-equal-height)>.vc_column_container {
+        -webkit-box-align: center;
+        -webkit-align-items: center;
+        -ms-flex-align: center;
+        align-items: center;
+    }
+
+    .vc_column-inner::before,
+    .vc_column-inner::after {
+        content: " ";
+        display: table;
+    }
+
+    .vc_column-inner::after {
+        clear: both;
+    }
+
+    .vc_column_container {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .vc_column_container>.vc_column-inner {
+        box-sizing: border-box;
+        padding-left: 15px;
+        padding-right: 15px;
+        width: 100%;
+    }
+
+    .vc_row-has-fill>.vc_column_container>.vc_column-inner,
+    .vc_row-has-fill+.vc_row>.vc_column_container>.vc_column-inner {
+        padding-top: 35px;
+    }
+
+    .vc_row.vc_row-o-equal-height>.vc_column_container {
+        -webkit-box-align: stretch;
+        -webkit-align-items: stretch;
+        -ms-flex-align: stretch;
+        align-items: stretch;
+    }
+
+    .wpb_single_image a {
+        border: none;
+        outline: none;
+    }
+
+    .wpb_single_image img {
+        height: auto;
+        max-width: 100%;
+        vertical-align: top;
+    }
+
+    .wpb_single_image .vc_single_image-wrapper {
+        display: inline-block;
+        vertical-align: top;
+        max-width: 100%;
+    }
+
+    .wpb_single_image.vc_align_left {
+        text-align: left;
+    }
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/uploads/sites/232/porto_styles/bootstrap.css ; media=all */
+@media all {
+
+    .col-xl-2,
+    .col-xl-3,
+    .col-lg-2,
+    .col-lg-3,
+    .col-lg-4,
+    .col-lg-5,
+    .col-lg-8,
+    .col-lg-12,
+    .col-md-2,
+    .col-md-3,
+    .col-md-4,
+    .col-md-5,
+    .col-md-6,
+    .col-md-12 {
+        width: 100%;
+        flex: 0 0 auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    hr {
+        margin: 1rem 0;
+        color: inherit;
+        background-color: currentColor;
+        border: 0;
+        opacity: 0.25;
+    }
+
+    hr:not([size]) {
+        height: 1px;
+    }
+
+    h2,
+    h3,
+    h4 {
+        margin-top: 0;
+        margin-bottom: 0.5rem;
+        font-weight: 500;
+        line-height: 1.2;
+    }
+
+    h2 {
+        font-size: calc(1.3rem + 0.6vw);
+    }
+
+    @media (min-width:1200px) {
+        h2 {
+            font-size: 1.75rem;
+        }
+    }
+
+    h3 {
+        font-size: calc(1.278125rem + 0.3375vw);
+    }
+
+    @media (min-width:1200px) {
+        h3 {
+            font-size: 1.53125rem;
+        }
+    }
+
+    h4 {
+        font-size: calc(1.25625rem + 0.075vw);
+    }
+
+    @media (min-width:1200px) {
+        h4 {
+            font-size: 1.3125rem;
+        }
+    }
+
+    p {
+        margin-top: 0;
+        margin-bottom: 1rem;
+    }
+
+    ul {
+        padding-left: 2rem;
+    }
+
+    ul {
+        margin-top: 0;
+        margin-bottom: 1rem;
+    }
+
+    ul ul {
+        margin-bottom: 0;
+    }
+
+    strong {
+        font-weight: bolder;
+    }
+
+    a {
+        color: #698a9f;
+        text-decoration: none;
+    }
+
+    a:hover {
+        color: #546e7f;
+    }
+
+    figure {
+        margin: 0 0 1rem;
+    }
+
+    img,
+    svg {
+        vertical-align: middle;
+    }
+
+    button {
+        border-radius: 0;
+    }
+
+    button:focus:not(:focus-visible) {
+        outline: 0;
+    }
+
+    input,
+    button {
+        margin: 0;
+        font-family: inherit;
+        font-size: inherit;
+        line-height: inherit;
+    }
+
+    button {
+        text-transform: none;
+    }
+
+    [role="button"] {
+        cursor: pointer;
+    }
+
+    button,
+    [type="button"],
+    [type="submit"] {
+        -webkit-appearance: button;
+    }
+
+    button:not(:disabled),
+    [type="button"]:not(:disabled),
+    [type="submit"]:not(:disabled) {
+        cursor: pointer;
+    }
+
+    fieldset {
+        min-width: 0;
+        padding: 0;
+        margin: 0;
+        border: 0;
+    }
+
+    .list-unstyled {
+        padding-left: 0;
+        list-style: none;
+    }
+
+    .img-thumbnail {
+        padding: 0;
+        background-color: #fff;
+        border: 0 solid transparent;
+        border-radius: 0;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .container-fluid {
+        width: 100%;
+        padding-right: var(--bs-gutter-x, 10px);
+        padding-left: var(--bs-gutter-x, 10px);
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .row {
+        --bs-gutter-x: 20px;
+        --bs-gutter-y: 0;
+        display: flex;
+        flex-wrap: wrap;
+        margin-top: calc(var(--bs-gutter-y) * -1);
+        margin-right: calc(var(--bs-gutter-x) / -2);
+        margin-left: calc(var(--bs-gutter-x) / -2);
+    }
+
+    .row>* {
+        flex-shrink: 0;
+        max-width: 100%;
+        padding-right: calc(var(--bs-gutter-x) / 2);
+        padding-left: calc(var(--bs-gutter-x) / 2);
+        margin-top: var(--bs-gutter-y);
+    }
+
+    .col-1 {
+        width: 8.3333333333%;
+    }
+
+    .col-2 {
+        width: 16.6666666667%;
+    }
+
+    .col-4 {
+        width: 33.3333333333%;
+    }
+
+    .col-8 {
+        width: 66.6666666667%;
+    }
+
+    @media (min-width:768px) {
+        .col-md-2 {
+            width: 16.6666666667%;
+        }
+
+        .col-md-3 {
+            width: 25%;
+        }
+
+        .col-md-4 {
+            width: 33.3333333333%;
+        }
+
+        .col-md-5 {
+            width: 41.6666666667%;
+        }
+
+        .col-md-6 {
+            width: 50%;
+        }
+
+        .col-md-12 {
+            width: 100%;
+        }
+    }
+
+    @media (min-width:992px) {
+        .col-lg-2 {
+            width: 16.6666666667%;
+        }
+
+        .col-lg-3 {
+            width: 25%;
+        }
+
+        .col-lg-4 {
+            width: 33.3333333333%;
+        }
+
+        .col-lg-5 {
+            width: 41.6666666667%;
+        }
+
+        .col-lg-8 {
+            width: 66.6666666667%;
+        }
+
+        .col-lg-12 {
+            width: 100%;
+        }
+    }
+
+    @media (min-width:1300px) {
+        .col-xl-2 {
+            width: 16.6666666667%;
+        }
+
+        .col-xl-3 {
+            width: 25%;
+        }
+    }
+
+    .form-control {
+        display: block;
+        width: 100%;
+        padding: 0.375rem 0.75rem;
+        font-size: 0.875rem;
+        font-weight: 400;
+        line-height: 1.7143;
+        color: #777;
+        background-color: #fff;
+        background-clip: padding-box;
+        border: 1px solid #ccc;
+        appearance: none;
+        border-radius: 0;
+        transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+        .form-control {
+            transition: none;
+        }
+    }
+
+    .form-control:focus {
+        color: #777;
+        background-color: #fff;
+        border-color: #66afe9;
+        outline: 0;
+        box-shadow: 0 0 0 0.25rem rgba(105, 138, 159, 0.25);
+    }
+
+    .form-control::placeholder {
+        color: #999;
+        opacity: 1;
+    }
+
+    .form-control:disabled {
+        background-color: #eee;
+        opacity: 1;
+    }
+
+    .btn {
+        display: inline-block;
+        font-weight: 400;
+        color: #777;
+        text-align: center;
+        vertical-align: middle;
+        user-select: none;
+        background-color: transparent;
+        border: 1px solid transparent;
+        border-radius: 0;
+    }
+
+    .btn:hover {
+        color: #777;
+    }
+
+    .btn:focus {
+        outline: 0;
+        box-shadow: 0 0 0 0.25rem rgba(105, 138, 159, 0.25);
+    }
+
+    .btn:disabled {
+        pointer-events: none;
+        opacity: 0.65;
+    }
+
+    .btn-sm {
+        padding: 0.25rem 0.5rem;
+        font-size: 0.765625rem;
+        border-radius: 0;
+    }
+
+    .vc_column_container {
+        position: relative;
+    }
+
+    @media (min-width:768px) {
+        .text-md-right {
+            text-align: right !important;
+        }
+    }
+
+    .clearfix::after {
+        display: block;
+        clear: both;
+        content: "";
+    }
+
+    .text-truncate {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .align-middle {
+        vertical-align: middle !important;
+    }
+
+    .overflow-hidden {
+        overflow: hidden !important;
+    }
+
+    .d-inline-block {
+        display: inline-block !important;
+    }
+
+    .d-block {
+        display: block !important;
+    }
+
+    .d-flex {
+        display: flex !important;
+    }
+
+    .d-none {
+        display: none !important;
+    }
+
+    .border-0 {
+        border: 0 !important;
+    }
+
+    .w-100 {
+        width: 100% !important;
+    }
+
+    .h-100 {
+        height: 100% !important;
+    }
+
+    .flex-fill {
+        flex: 1 1 auto !important;
+    }
+
+    .flex-wrap {
+        flex-wrap: wrap !important;
+    }
+
+    .align-items-start {
+        align-items: flex-start !important;
+    }
+
+    .align-items-center {
+        align-items: center !important;
+    }
+
+    .m-0 {
+        margin: 0 !important;
+    }
+
+    .mx-auto {
+        margin-right: auto !important;
+        margin-left: auto !important;
+    }
+
+    .me-0 {
+        margin-right: 0 !important;
+    }
+
+    .me-4 {
+        margin-right: 1.5rem !important;
+    }
+
+    .mb-0 {
+        margin-bottom: 0 !important;
+    }
+
+    .mb-2 {
+        margin-bottom: 0.5rem !important;
+    }
+
+    .mb-3 {
+        margin-bottom: 1rem !important;
+    }
+
+    .pe-2 {
+        padding-right: 0.5rem !important;
+    }
+
+    .lh-1 {
+        line-height: 1 !important;
+    }
+
+    .text-decoration-underline {
+        text-decoration: underline !important;
+    }
+
+    .text-uppercase {
+        text-transform: uppercase !important;
+    }
+
+    .text-capitalize {
+        text-transform: capitalize !important;
+    }
+
+    .text-secondary {
+        color: #df7651 !important;
+    }
+
+    .text-reset {
+        color: inherit !important;
+    }
+
+    @media (min-width:768px) {
+        .d-md-block {
+            display: block !important;
+        }
+
+        .d-md-none {
+            display: none !important;
+        }
+
+        .mb-md-2 {
+            margin-bottom: 0.5rem !important;
+        }
+    }
+
+    @media (min-width:992px) {
+        .d-lg-inline-block {
+            display: inline-block !important;
+        }
+
+        .d-lg-block {
+            display: block !important;
+        }
+
+        .d-lg-flex {
+            display: flex !important;
+        }
+
+        .d-lg-none {
+            display: none !important;
+        }
+
+        .order-lg-last {
+            order: 6 !important;
+        }
+
+        .mt-lg-4 {
+            margin-top: 1.5rem !important;
+        }
+
+        .mb-lg-4 {
+            margin-bottom: 1.5rem !important;
+        }
+    }
+
+    @media (min-width:1300px) {
+        .d-xl-block {
+            display: block !important;
+        }
+    }
+
+    .container-fluid {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/css/plugins_optimized.css ; media=all */
+@media all {
+    .fas {
+        -moz-osx-font-smoothing: grayscale;
+        -webkit-font-smoothing: antialiased;
+        display: var(--fa-display, inline-block);
+        font-style: normal;
+        font-variant: normal;
+        line-height: 1;
+        text-rendering: auto;
+    }
+
+    .fas {
+        font-family: "Font Awesome 6 Free";
+    }
+
+    .fa-bars:before {
+        content: "\f0c9";
+    }
+
+    .fa-angle-right:before {
+        content: "\f105";
+    }
+
+    .fas {
+        font-weight: 900;
+    }
+
+    .owl-carousel {
+        display: none;
+        width: 100%;
+        -webkit-tap-highlight-color: transparent;
+        position: relative;
+        z-index: 1;
+    }
+
+    .owl-carousel .owl-stage {
+        position: relative;
+        -ms-touch-action: pan-Y;
+        touch-action: manipulation;
+        -moz-backface-visibility: hidden;
+    }
+
+    .owl-carousel .owl-stage:after {
+        content: ".";
+        display: block;
+        clear: both;
+        visibility: hidden;
+        line-height: 0;
+        height: 0;
+    }
+
+    .owl-carousel .owl-stage-outer {
+        position: relative;
+        overflow: hidden;
+        -webkit-transform: translate3d(0px, 0px, 0px);
+    }
+
+    .owl-carousel .owl-item {
+        -webkit-backface-visibility: hidden;
+        -moz-backface-visibility: hidden;
+        -ms-backface-visibility: hidden;
+        -webkit-transform: translate3d(0, 0, 0);
+        -ms-transform: translate3d(0, 0, 0);
+    }
+
+    .owl-carousel .owl-item {
+        position: relative;
+        min-height: 1px;
+        float: left;
+        -webkit-backface-visibility: hidden;
+        -webkit-tap-highlight-color: transparent;
+        -webkit-touch-callout: none;
+    }
+
+    .owl-carousel .owl-item img {
+        display: block;
+        width: 100%;
+    }
+
+    .owl-carousel .owl-dot,
+    .owl-carousel .owl-nav .owl-next,
+    .owl-carousel .owl-nav .owl-prev {
+        cursor: pointer;
+        -webkit-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+    }
+
+    .owl-carousel .owl-dot,
+    .owl-carousel .owl-nav .owl-next,
+    .owl-carousel .owl-nav .owl-prev {
+        background: none;
+        color: inherit;
+        border: none;
+        padding: 0;
+        font: inherit;
+    }
+
+    .owl-carousel.owl-loaded {
+        display: block;
+    }
+
+    .owl-carousel.owl-drag .owl-item {
+        touch-action: pan-y;
+        -webkit-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+    }
+
+    .owl-carousel .owl-nav {
+        margin-top: 10px;
+        text-align: center;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .owl-carousel .owl-nav [class*=owl-] {
+        color: #FFF;
+        font-size: 14px;
+        margin: 5px;
+        padding: 4px 7px;
+        background: #D6D6D6;
+        display: inline-block;
+        cursor: pointer;
+    }
+
+    .owl-carousel .owl-nav [class*=owl-]:hover {
+        background: var(--porto-primary-dark-5);
+        color: #FFF;
+        text-decoration: none;
+    }
+
+    .owl-carousel .owl-nav .disabled {
+        opacity: 0.5;
+        cursor: default;
+    }
+
+    .owl-carousel .owl-dots {
+        text-align: center;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .owl-carousel .owl-dots .owl-dot {
+        display: inline-block;
+        zoom: 1;
+        *display: inline;
+    }
+
+    .owl-carousel .owl-dots .owl-dot span {
+        width: 8px;
+        height: 8px;
+        margin: 5px 4px;
+        background: #D6D6D6;
+        display: block;
+        -webkit-backface-visibility: visible;
+        transition: opacity 0.2s;
+        border-radius: 30px;
+    }
+
+    .owl-carousel .owl-dots .owl-dot.active span,
+    .owl-carousel .owl-dots .owl-dot:hover span {
+        background: var(--porto-primary-dark-5);
+    }
+
+    [class^=Simple-Line-Icons-] {
+        font-family: "Simple-Line-Icons" !important;
+        speak: none;
+        font-style: normal;
+        font-weight: normal;
+        font-variant: normal;
+        text-transform: none;
+        line-height: 1;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .Simple-Line-Icons-phone:before {
+        content: "\e600";
+    }
+
+    [class*=" porto-icon-"]:before,
+    [class^=porto-icon-]:before {
+        font-family: "porto";
+        font-style: normal;
+        font-weight: normal;
+        speak: none;
+        display: inline-block;
+        text-decoration: inherit;
+        width: 1em;
+        margin-right: 0.1em;
+        text-align: center;
+        font-variant: normal;
+        text-transform: none;
+        line-height: 1em;
+        margin-left: 0.1em;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .porto-icon-chevron-right:before {
+        content: "\e850";
+    }
+
+    .porto-icon-compare-link:before {
+        content: "\e867";
+    }
+
+    .porto-icon-cat-default:before {
+        content: "\e868";
+    }
+
+    .porto-icon-money:before {
+        content: "\e87c";
+    }
+
+    .porto-icon-shipping:before {
+        content: "\e87d";
+    }
+
+    .porto-icon-support:before {
+        content: "\e87e";
+    }
+
+    .porto-icon-magnifier:before {
+        content: "\e884";
+    }
+
+    .porto-icon-shopping-cart:before {
+        content: "\e8ba";
+    }
+
+    .porto-icon-cart-thick:before {
+        content: "\e700";
+    }
+
+    .porto-icon-long-arrow-alt:before {
+        content: "\e70b";
+    }
+
+    .porto-icon-user-2:before {
+        content: "\e91a";
+    }
+
+    .porto-icon-wishlist-2:before {
+        content: "\e91b";
+    }
+
+    .porto-icon-instagram:before {
+        content: "\f16d";
+    }
+
+    .porto-icon-help-2:before {
+        content: "\f87d";
+    }
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/css/theme.css ; media=all */
+@media all {
+    a:hover {
+        color: var(--porto-primary-light-5);
+    }
+
+    a:active,
+    a:focus {
+        color: var(--porto-primary-dark-5);
+    }
+
+    .pull-right {
+        float: right;
+    }
+
+    .row:after,
+    .row:before {
+        content: none;
+    }
+
+    a.nolink {
+        pointer-events: none;
+    }
+
+    input {
+        max-width: 100%;
+    }
+
+    h2 {
+        font: var(--porto-h2-fst, normal) var(--porto-h2-fw, 700) var(--porto-h2-fs, 2.2em)/var(--porto-h2-lh, 40px) var(--porto-h2-ff, var(--porto-body-ff)), sans-serif;
+        color: var(--porto-h2-color, var(--porto-heading-color));
+        letter-spacing: var(--porto-h2-ls, -0.05em);
+        margin-bottom: 32px;
+    }
+
+    h3 {
+        font: var(--porto-h3-fst, normal) var(--porto-h3-fw, 700) var(--porto-h3-fs, 1.8em)/var(--porto-h3-lh, 32px) var(--porto-h3-ff, var(--porto-body-ff)), sans-serif;
+        color: var(--porto-h3-color, var(--porto-heading-color));
+        letter-spacing: var(--porto-h3-ls, -0.05em);
+        margin-bottom: 20px;
+    }
+
+    h4 {
+        font: var(--porto-h4-fst, normal) var(--porto-h4-fw, 700) var(--porto-h4-fs, 1.4em)/var(--porto-h4-lh, 27px) var(--porto-h4-ff, var(--porto-body-ff)), sans-serif;
+        color: var(--porto-h4-color, var(--porto-heading-color));
+        letter-spacing: var(--porto-h4-ls, -0.05em);
+        margin: 0 0 14px 0;
+    }
+
+    @media (max-width:575px) {
+        h2 {
+            line-height: 40px;
+        }
+    }
+
+    p {
+        margin: 0 0 1.25rem;
+    }
+
+    strong {
+        font-weight: 700;
+    }
+
+    input[type=email],
+    input[type=text] {
+        -webkit-appearance: none;
+    }
+
+    .form-control,
+    input[type=email],
+    input[type=text] {
+        border: 1px solid;
+        outline: none;
+        box-shadow: none;
+        text-align: left;
+        line-height: 1.42857;
+        padding: 8px 12px;
+        font-size: 0.85rem;
+        vertical-align: middle;
+        height: auto;
+    }
+
+    .form-control:focus {
+        border-color: var(--porto-input-bc);
+    }
+
+    .form-control:focus {
+        box-shadow: 0 1px 1px rgba(0, 0, 0, 0.075) inset;
+    }
+
+    [type=submit] {
+        border: 1px solid var(--porto-primary-color);
+        color: #fff;
+        padding: 8px 10px;
+        line-height: 1.42857;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+        -webkit-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+        -webkit-user-drag: none;
+        -moz-user-drag: none;
+    }
+
+    .img-thumbnail {
+        position: relative;
+    }
+
+    .btn {
+        margin: 0;
+    }
+
+    .vc_btn3.vc_btn3-size-md {
+        border-radius: 4px;
+    }
+
+    .btn,
+    .vc_btn3.vc_btn3-size-md {
+        padding: 0.533rem 0.933rem;
+        font-size: 0.8rem;
+        line-height: 1.42857;
+    }
+
+    .btn-sm {
+        padding: 0.3rem 0.65rem;
+        font-size: 0.75rem;
+        line-height: 1.5;
+    }
+
+    .btn {
+        transition: color 0.15s, background-color 0.15s, border-color 0.15s, box-shadow 0.15s, transform 0.2s;
+        cursor: pointer;
+    }
+
+    button {
+        border: 1px solid #ccc;
+    }
+
+    .btn-icon {
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .btn-icon i {
+        margin-right: 10px;
+    }
+
+    .btn-icon-right i {
+        margin-right: 0;
+        margin-left: 10px;
+    }
+
+    [type=submit] {
+        background-color: var(--porto-primary-color);
+        border-color: var(--porto-primary-color);
+        color: var(--porto-primary-color-inverse);
+    }
+
+    [type=submit]:active,
+    [type=submit]:focus,
+    [type=submit]:hover {
+        background-color: var(--porto-primary-dark-5);
+        border-color: var(--porto-primary-dark-5);
+        color: var(--porto-primary-color-inverse);
+    }
+
+    .btn-dark {
+        background-color: var(--porto-dark-color, #212529);
+        border-color: var(--porto-dark-color, #212529) var(--porto-dark-color, #212529) var(--porto-dark-dark-10, #0a0c0d);
+        color: var(--porto-dark-color-inverse, #FFF);
+    }
+
+    .btn-dark:active,
+    .btn-dark:focus,
+    .btn-dark:hover {
+        border-color: var(--porto-dark-light-10, #383f45) var(--porto-dark-light-10, #383f45) var(--porto-dark-color, #212529);
+        background-color: var(--porto-dark-light-7, #31373d);
+        color: var(--porto-dark-color-inverse, #FFF);
+    }
+
+    .btn-light {
+        background-color: var(--porto-light-color, #fff);
+        border-color: var(--porto-light-color, #fff) var(--porto-light-color, #fff) var(--porto-light-dark-10, #e6e6e6);
+        color: var(--porto-light-color-inverse, #212529);
+    }
+
+    .btn-light:active,
+    .btn-light:focus,
+    .btn-light:hover {
+        border-color: var(--porto-light-light-10, white) var(--porto-light-light-10, white) var(--porto-light-color, #fff);
+        background-color: var(--porto-light-light-7, white);
+        color: var(--porto-light-color-inverse, #212529);
+    }
+
+    .btn i {
+        display: inline-block;
+        transition: transform 0.25s linear;
+        line-height: 1;
+    }
+
+    .btn.hover-icon-right:hover i {
+        transform: translateX(6px);
+    }
+
+    .size-full {
+        max-width: 100%;
+        height: auto;
+    }
+
+    li {
+        line-height: var(--porto-body-lh);
+    }
+
+    .has-ccols:not(.owl-loaded) {
+        display: flex;
+        width: auto;
+    }
+
+    .has-ccols {
+        flex-wrap: wrap;
+    }
+
+    .has-ccols>* {
+        max-width: 100%;
+        flex: 0 0 auto;
+        width: var(--porto-cw, 100%);
+    }
+
+    .ccols-1 {
+        --porto-cw: 100%;
+    }
+
+    .ccols-2 {
+        --porto-cw: 50%;
+    }
+
+    @media (min-width:576px) {
+        .ccols-sm-2>* {
+            --porto-cw: 50%;
+        }
+
+        .ccols-sm-3>* {
+            --porto-cw: 33.3333%;
+        }
+    }
+
+    @media (min-width:768px) {
+        .ccols-md-2>* {
+            --porto-cw: 50%;
+        }
+
+        .ccols-md-3>* {
+            --porto-cw: 33.3333%;
+        }
+
+        .ccols-md-4>* {
+            --porto-cw: 25%;
+        }
+    }
+
+    @media (min-width:992px) {
+        .ccols-lg-5>* {
+            --porto-cw: 20%;
+        }
+
+        .ccols-lg-6>* {
+            --porto-cw: 16.6666%;
+        }
+    }
+
+    .has-ccols.owl-loaded>div {
+        flex: none;
+        width: auto;
+        max-width: none;
+    }
+
+    .has-ccols.owl-loaded>.owl-nav {
+        width: 100%;
+    }
+
+    .has-ccols-spacing {
+        margin-left: calc(-1 * var(--porto-el-spacing, var(--porto-grid-gutter-width)) / 2);
+        margin-right: calc(-1 * var(--porto-el-spacing, var(--porto-grid-gutter-width)) / 2);
+    }
+
+    .has-ccols-spacing>* {
+        padding-left: calc(var(--porto-el-spacing, var(--porto-grid-gutter-width)) / 2);
+        padding-right: calc(var(--porto-el-spacing, var(--porto-grid-gutter-width)) / 2);
+    }
+
+    .owl-carousel {
+        margin-bottom: 20px;
+    }
+
+    .owl-carousel .owl-dot,
+    .owl-carousel .owl-nav button {
+        outline: none;
+    }
+
+    .owl-carousel .img-thumbnail {
+        max-width: 100%;
+    }
+
+    .owl-carousel .img-thumbnail img {
+        width: 100%;
+    }
+
+    .owl-carousel .owl-nav {
+        top: 50%;
+        position: absolute;
+        margin-top: 0;
+        width: 100%;
+        flex: none;
+    }
+
+    .owl-carousel .owl-nav .owl-next,
+    .owl-carousel .owl-nav .owl-prev {
+        position: absolute;
+        width: 30px;
+        height: 30px;
+        text-align: center;
+        line-height: 22px;
+        margin: 0;
+        transform: translateY(-50%);
+        background-color: var(--porto-primary-color);
+        border-color: var(--porto-primary-color);
+        color: var(--porto-primary-color-inverse);
+    }
+
+    .owl-carousel .owl-nav .owl-prev {
+        left: 0;
+    }
+
+    .owl-carousel .owl-nav .owl-prev:before {
+        font-family: "Porto";
+        content: "\e819";
+    }
+
+    .owl-carousel .owl-nav .owl-next {
+        right: 0;
+    }
+
+    .owl-carousel .owl-nav .owl-next:before {
+        font-family: "Porto";
+        content: "\e81a";
+    }
+
+    .owl-carousel .owl-nav [class*=owl-]:active,
+    .owl-carousel .owl-nav [class*=owl-]:focus,
+    .owl-carousel .owl-nav [class*=owl-]:hover {
+        background-color: var(--porto-primary-dark-5);
+        border-color: var(--porto-primary-dark-5);
+    }
+
+    .owl-carousel .owl-dots {
+        margin-top: 1em;
+    }
+
+    .owl-carousel.custom-dots .owl-dots {
+        position: absolute;
+        margin-top: 0 !important;
+        line-height: 1;
+    }
+
+    .owl-carousel.custom-dots .owl-dots .owl-dot {
+        vertical-align: middle;
+    }
+
+    .owl-carousel.nav-pos-inside .owl-nav .owl-prev {
+        left: 15px;
+    }
+
+    .owl-carousel.nav-pos-inside .owl-nav .owl-next {
+        right: 15px;
+    }
+
+    .owl-carousel.nav-center-images-only .owl-nav {
+        top: 37%;
+    }
+
+    .font-weight-semibold {
+        font-weight: 600;
+    }
+
+    .font-weight-semibold * {
+        font-weight: 600;
+    }
+
+    body a {
+        outline: none !important;
+    }
+
+    .align-left {
+        text-align: left;
+    }
+
+    video {
+        max-width: 100%;
+        vertical-align: middle;
+    }
+
+    .fill {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        padding: 0 !important;
+        margin: 0 !important;
+        overflow: hidden;
+    }
+
+    .hover-effect-dir .fill {
+        top: auto;
+        left: auto;
+        background: rgba(33, 37, 41, 0.8);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .fill .centered-icon {
+        background: var(--porto-body-bg);
+        color: var(--porto-heading-color);
+        width: 36px;
+        height: 36px;
+        border-radius: 100%;
+        text-align: center;
+        line-height: 36px;
+    }
+
+    .p-relative {
+        position: relative;
+    }
+
+    hr {
+        opacity: 1;
+        border: 0;
+        height: 1px;
+    }
+
+    hr {
+        margin: 1.375rem 0;
+    }
+
+    hr.solid {
+        background: var(--porto-normal-bc);
+    }
+
+    .porto-separator {
+        margin: 0 0 22px;
+    }
+
+    .porto-separator .separator-line {
+        margin: 0 auto;
+    }
+
+    .separator {
+        display: inline-block;
+        height: 1.2em;
+        vertical-align: middle;
+        border-left: 1px solid var(--porto-normal-bc);
+    }
+
+    .share-links {
+        vertical-align: middle;
+    }
+
+    .share-links a {
+        font-size: 0.8rem;
+        color: #fff;
+        text-indent: -9999em;
+        text-align: center;
+        width: 2.2857em;
+        height: 2.2857em;
+        display: inline-block;
+        margin: 0.2857em 0.5714em 0.2857em 0;
+        position: relative;
+        vertical-align: middle;
+        transition: 0.25s;
+        transform: translate3d(0, 0, 0);
+    }
+
+    .share-links a:before {
+        font-family: var(--fa-style-family-brands, "Font Awesome 6 Brands");
+        text-indent: 0;
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 0;
+        bottom: 0;
+        line-height: 23px;
+        height: 22px;
+        margin: auto;
+        z-index: 2;
+    }
+
+    .share-links a:focus,
+    .share-links a:hover {
+        opacity: 0.9;
+        color: #fff;
+    }
+
+    .share-links .share-twitter {
+        background: #1aa9e1;
+    }
+
+    .share-links .share-twitter:before {
+        content: "\e61b";
+    }
+
+    .share-links .share-facebook {
+        background: #3b5a9a;
+    }
+
+    .share-links .share-facebook:before {
+        content: "\f39e";
+    }
+
+    .share-links .share-instagram {
+        background: #7c4a3a;
+    }
+
+    .share-links .share-instagram:before {
+        content: "\f16d";
+    }
+
+    .menu-item[class*=col-] {
+        flex: none;
+        width: auto;
+        max-width: none;
+        min-height: 0;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .mejs-overlay-button:before,
+    .star-rating {
+        font-family: var(--fa-style-family-classic, "Font Awesome 6 Free");
+        font-weight: 900;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    [data-bs-original-title] {
+        position: relative;
+    }
+
+    .porto-lazyload {
+        transition: 0.3s ease;
+    }
+
+    .porto-lazyload:not(.lazy-load-loaded) {
+        opacity: 0;
+    }
+
+    .footer .wysija-input {
+        height: 44px;
+        font-size: 0.75rem;
+        border-width: 0;
+        background-clip: border-box;
+    }
+
+    .footer .wysija-input {
+        border-top-right-radius: 0;
+        border-bottom-right-radius: 0;
+        border-right-width: 1px;
+        width: 100%;
+    }
+
+    .star-rating {
+        display: block;
+        cursor: pointer;
+        float: none;
+        position: relative;
+        font-size: 11px;
+        height: 1.2em;
+        line-height: 1.2em;
+        overflow: hidden;
+        position: relative;
+        width: 6em;
+        letter-spacing: 0.1em;
+        text-align: left;
+        white-space: nowrap;
+    }
+
+    .star-rating:before {
+        content: "\f005" "\f005" "\f005" "\f005" "\f005";
+        float: left;
+        left: 0;
+        position: absolute;
+        top: 0;
+    }
+
+    .star-rating span {
+        float: left;
+        left: 0;
+        overflow: hidden;
+        padding-top: 1.5em;
+        position: absolute;
+        top: 0;
+    }
+
+    .star-rating span:before {
+        color: #6a6a6d;
+        content: "\f005" "\f005" "\f005" "\f005" "\f005";
+        left: 0;
+        position: absolute;
+        top: 0;
+    }
+
+    .entry-title {
+        margin-top: 0;
+    }
+
+    .page-content:after {
+        content: "";
+        display: table;
+        clear: both;
+    }
+
+    .no-padding {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .row.no-padding {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .row.no-padding>.vc_column_container {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .vc_row.wpb_row {
+        margin-bottom: 0;
+    }
+
+    .container-fluid {
+        padding-left: var(--porto-fluid-spacing);
+        padding-right: var(--porto-fluid-spacing);
+    }
+
+    .container-fluid .top-row:not(.porto-inner-container) {
+        padding-left: var(--porto-container-spacing);
+        padding-right: var(--porto-container-spacing);
+    }
+
+    .mega-menu {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .mega-menu li.menu-item {
+        display: block;
+        position: relative;
+        margin: 0;
+    }
+
+    .mega-menu li.menu-item>a {
+        display: block;
+        text-align: left;
+        position: relative;
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+    .mega-menu li.menu-item>a>i {
+        margin-right: 0.5rem;
+        vertical-align: middle;
+        line-height: 1;
+    }
+
+    .mega-menu li.menu-item>a>[class*=flag-] {
+        display: inline-block;
+        width: 16px;
+        height: 11px;
+        margin-top: -2px;
+        margin-right: 6px;
+        margin-left: 1px;
+        vertical-align: middle;
+        line-height: 0;
+    }
+
+    .mega-menu li.menu-item>a>[class*=flag-]:before {
+        display: none;
+    }
+
+    .mega-menu li.menu-item>a:hover {
+        z-index: 1;
+    }
+
+    .mega-menu ul.sub-menu {
+        padding-left: 0;
+        list-style: none;
+    }
+
+    li.menu-item>.nolink {
+        cursor: default;
+    }
+
+    .mega-menu {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .mega-menu>li.menu-item>a {
+        display: inline-block;
+        font-size: 0.8571em;
+        font-weight: 700;
+        line-height: 20px;
+        padding: 9px 12px 8px;
+        text-transform: var(--porto-menu-text-transform);
+    }
+
+    .mega-menu>li.menu-item>a>i {
+        width: auto;
+    }
+
+    .mega-menu>li.menu-item:hover>a {
+        color: #fff;
+    }
+
+    .mega-menu>li.menu-item.has-sub:hover {
+        z-index: 111;
+    }
+
+    .mega-menu .popup {
+        position: absolute;
+        text-align: left;
+        top: 100%;
+        margin: 0;
+        z-index: 111;
+        min-width: 100%;
+        line-height: 20px;
+        will-change: transform, top;
+        font-size: 0.9em;
+        max-width: none;
+        max-height: none;
+    }
+
+    .mega-menu .wide .popup {
+        border-top: 3px solid var(--porto-primary-color);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        display: none;
+        right: auto;
+        left: 0;
+        color: var(--porto-body-color);
+    }
+
+    .mega-menu .wide .popup>.inner {
+        padding: 10px;
+        background: var(--porto-normal-bg);
+    }
+
+    .mega-menu .menu-block-after>.porto-block>div {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        width: 100%;
+    }
+
+    .porto-wide-sub-menu .menu-item {
+        line-height: inherit;
+    }
+
+    .porto-wide-sub-menu {
+        max-width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    @media (max-width:991px) {
+        .porto-wide-sub-menu {
+            display: block;
+        }
+    }
+
+    .porto-wide-sub-menu>li.menu-block-item {
+        margin-bottom: -20px;
+    }
+
+    @media (max-width:991px) {
+        .porto-wide-sub-menu>li.menu-block-item {
+            margin-bottom: 0;
+        }
+    }
+
+    .porto-wide-sub-menu>li>a {
+        font-weight: 600;
+        padding-bottom: 5px;
+        color: var(--porto-heading-color);
+        text-transform: var(--porto-menu-text-transform);
+        transform: translate3d(0, 0, 0);
+    }
+
+    .mega-menu .popup {
+        top: -3000px;
+    }
+
+    .mega-menu .popup li.menu-item>a {
+        transition: transform 0.3s linear;
+        transform: translate3d(0, -5px, 0);
+    }
+
+    .mega-menu>li.menu-item .popup {
+        transition: transform 0.3s linear;
+        transform: translate3d(0, -5px, 0);
+    }
+
+    .mega-menu>li.menu-item:hover .popup {
+        top: 100%;
+        transform: translate3d(0, 0, 0);
+    }
+
+    .mega-menu>li.menu-item:hover li.menu-item>a {
+        transform: translate3d(0, 0, 0);
+    }
+
+    .mega-menu.show-arrow>li.has-sub>a:after {
+        display: inline-block;
+        content: "\e81c";
+        font-family: "porto";
+        font-weight: 400;
+        font-size: 1em;
+        margin: 0 0 0 5px;
+        line-height: 1;
+    }
+
+    .mega-menu.menu-hover-line>li.menu-item>a:before {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 3px;
+        top: 0;
+        left: 0;
+        opacity: 0;
+        background: var(--porto-primary-color);
+    }
+
+    .mega-menu.menu-hover-line>li.menu-item:hover>a:before {
+        opacity: 1;
+    }
+
+    .mega-menu.menu-hover-underline>li.menu-item>a:before {
+        top: 50%;
+        margin-top: 15px;
+        width: auto;
+        left: 0;
+        right: 15px;
+        transition: cubic-bezier(0.55, 0, 0.1, 1) right 0.3s, opacity 0.3s;
+    }
+
+    .mega-menu.menu-hover-underline>li.menu-item:hover>a:before {
+        right: 0;
+    }
+
+    .porto-view-switcher .narrow li.menu-item>a {
+        text-transform: var(--porto-menu-text-transform);
+    }
+
+    .currency-switcher .sub-menu .menu-item {
+        cursor: pointer;
+        white-space: nowrap;
+    }
+
+    @media (min-width:992px) {
+        .mega-menu .desktop-link-hide {
+            display: none !important;
+        }
+    }
+
+    #header .searchform-popup .search-toggle {
+        color: var(--porto-header-link-color-regular, #999);
+    }
+
+    #header .searchform-popup .search-toggle:hover {
+        color: var(--porto-header-link-color-hover, #999);
+    }
+
+    #header a {
+        transition: color 0.2s ease-in-out, background-color 0.2s ease-in-out, border-color 0.2s ease-in-out;
+    }
+
+    #header .logo {
+        margin: 0;
+        padding: 0;
+        min-width: 80px;
+        line-height: 0;
+        max-width: var(--porto-logo-mw);
+    }
+
+    #header .logo a {
+        display: inline-block;
+        max-width: 100%;
+    }
+
+    #header .logo img {
+        display: none;
+        color: transparent;
+        max-width: 100%;
+        transform-origin: left center;
+    }
+
+    #header .logo .standard-logo {
+        display: inline-block;
+    }
+
+    @media not all,
+    only screen and (min-resolution:1.5dppx),
+    only screen and (min-resolution:144dpi) {
+        #header .logo .standard-logo {
+            display: none;
+        }
+
+        #header .logo .retina-logo {
+            display: inline-block;
+        }
+    }
+
+    .no-flag li.menu-item>a>[class*=flag-] {
+        display: none;
+    }
+
+    #header .porto-view-switcher {
+        font-size: 0.7857em;
+        display: inline-block;
+        vertical-align: middle;
+        margin-top: 3px;
+        margin-bottom: 3px;
+    }
+
+    #header .porto-view-switcher>li.menu-item {
+        margin-right: 0;
+    }
+
+    #header .porto-view-switcher>li.menu-item>a {
+        font-size: 1em;
+        font-weight: var(--porto-header-top-link-fw, 400);
+        padding: 0 5px;
+        line-height: 26px;
+    }
+
+    #header .porto-view-switcher>li.menu-item.has-sub:hover>a {
+        margin-bottom: 0;
+    }
+
+    #header .porto-view-switcher>li.menu-item>.popup {
+        margin-top: 0;
+        border-width: 0;
+    }
+
+    #header .porto-view-switcher .narrow .inner>ul.sub-menu {
+        box-shadow: 0 10px 30px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    #header .porto-view-switcher .narrow ul.sub-menu {
+        padding: 5px 0;
+        min-width: 0;
+    }
+
+    #header .porto-view-switcher .narrow li.menu-item>a {
+        font-size: 1em;
+        padding: 0 7px;
+        line-height: 25px;
+        border-bottom-width: 0;
+    }
+
+    #header .searchform {
+        display: inline-block;
+        border: 1px solid var(--porto-searchform-border-color, #ccc);
+        line-height: 38px;
+        font-size: 0.8125rem;
+        padding: 0;
+        vertical-align: middle;
+    }
+
+    @media (max-width:991px) {
+        #header .searchform {
+            border-width: 5px;
+            display: none;
+            position: absolute;
+            right: -25px;
+            top: 100%;
+            margin-top: 8px;
+            z-index: 1003;
+            box-shadow: 0 5px 8px rgba(0, 0, 0, 0.15);
+        }
+    }
+
+    @media (max-width:375px) {
+        #header .searchform {
+            right: -80px;
+        }
+    }
+
+    #header .searchform .searchform-fields {
+        display: flex;
+    }
+
+    #header .searchform .button-wrap,
+    #header .searchform .text {
+        display: block;
+        text-align: left;
+    }
+
+    #header .searchform .button-wrap {
+        margin: 0;
+    }
+
+    #header .searchform button,
+    #header .searchform input {
+        background: none;
+        border-radius: 0;
+        border: none;
+        outline: none;
+        box-shadow: none;
+        margin-bottom: 0;
+        display: block;
+        color: var(--porto-searchform-text-color, var(--porto-body-color));
+    }
+
+    #header .searchform input::placeholder {
+        opacity: 0.7;
+    }
+
+    #header .searchform button,
+    #header .searchform input {
+        height: 40px;
+    }
+
+    #header .searchform input {
+        padding: 0 15px 0 15px;
+        width: 398px;
+        font-size: inherit;
+    }
+
+    @media (max-width:767px) {
+        #header .searchform input {
+            width: 280px;
+        }
+    }
+
+    @media (max-width:575px) {
+        #header .searchform input {
+            width: 234px;
+        }
+    }
+
+    @media (max-width:374px) {
+        #header .searchform input {
+            width: 200px;
+        }
+    }
+
+    @media (max-width:320px) {
+        #header .searchform input {
+            width: 190px;
+        }
+    }
+
+    #header .searchform input {
+        border-right: 1px solid var(--porto-searchform-border-color, #ccc);
+    }
+
+    #header .searchform-popup {
+        display: inline-block;
+        position: relative;
+    }
+
+    @media (max-width:991px) {
+        #header .searchform-popup.ssm-advanced-search-layout {
+            display: block;
+        }
+
+        #header .searchform-popup.ssm-advanced-search-layout .search-toggle {
+            display: none;
+        }
+
+        #header .searchform-popup.ssm-advanced-search-layout .searchform {
+            display: block;
+            position: static;
+            border-width: 1px;
+            margin-top: 0;
+        }
+    }
+
+    #header .searchform-popup .search-toggle {
+        cursor: pointer;
+        display: none;
+        text-align: center;
+        position: relative;
+        font-size: 26px;
+        vertical-align: middle;
+    }
+
+    #header .searchform-popup .search-toggle:after {
+        content: "";
+        position: absolute;
+        z-index: 1003;
+        display: none;
+        left: 50%;
+        top: 100%;
+        margin-left: -11px;
+        margin-top: -13px;
+        width: 22px;
+        height: 22px;
+        border: 11px solid transparent;
+        border-bottom-color: inherit;
+        transition: border-bottom-color 0.3s;
+    }
+
+    @media (max-width:991px) {
+        #header .searchform-popup .search-toggle {
+            display: inline-block;
+        }
+    }
+
+    @media (max-width:575px) {
+        #header .searchform-popup .searchform {
+            border-width: 3px;
+            margin-top: 6px;
+        }
+    }
+
+    @media (max-width:991px) {
+        #header div.searchform-popup.ssm-advanced-search-layout .searchform {
+            box-shadow: none;
+        }
+    }
+
+    #header .search-rounded:not(.simple-search-layout) .searchform {
+        border-radius: 25px;
+        line-height: 40px;
+    }
+
+    #header .search-rounded:not(.simple-search-layout) .live-search-list {
+        left: 15px;
+        right: 46px;
+        width: auto;
+    }
+
+    #header .search-rounded input {
+        padding: 0 15px 0 20px;
+        border-radius: 20px 0 0 20px;
+    }
+
+    #header .search-rounded button {
+        padding: 0 16px 0 13px;
+        border-radius: 0 20px 20px 0;
+    }
+
+    #header .advanced-search-layout button {
+        font-size: 16px;
+        padding: 0 15px;
+    }
+
+    #header.header-builder .advanced-search-layout button {
+        height: 34px;
+        line-height: 34px;
+    }
+
+    #header.header-builder .advanced-search-layout input {
+        border: none;
+        line-height: 1.5;
+        height: 34px;
+        width: 200px;
+    }
+
+    #header.header-builder .advanced-search-layout button {
+        padding: 0 12px;
+    }
+
+    #header.header-builder .advanced-search-layout .searchform {
+        box-shadow: 0 1px 1px rgba(0, 0, 0, 0.075) inset;
+    }
+
+    @media (min-width:992px) {
+        #header.header-builder .advanced-search-layout .searchform {
+            box-shadow: none;
+        }
+    }
+
+    #header .search-toggle .search-text {
+        display: none;
+        text-transform: uppercase;
+        margin-left: 5px;
+    }
+
+    #header .main-menu {
+        text-align: left;
+        background: none;
+    }
+
+    @media (max-width:991px) {
+        #header .main-menu {
+            display: none;
+        }
+    }
+
+    #header .main-menu>li.menu-item {
+        margin: 0 1px 0 0;
+    }
+
+    #header .main-menu>li.menu-item:last-child {
+        margin-right: 0;
+    }
+
+    #header .mobile-toggle {
+        cursor: pointer;
+        padding: 7px 13px;
+        text-align: center;
+        display: none;
+        font-size: 13px;
+        vertical-align: middle;
+        margin: 8px 0 8px 1em;
+        line-height: 20px;
+        border-radius: 0.25rem;
+    }
+
+    #header .mobile-toggle:first-child {
+        margin-left: 0;
+    }
+
+    @media (max-width:991px) {
+        #header .mobile-toggle {
+            display: inline-block;
+        }
+    }
+
+    .searchform {
+        position: relative;
+    }
+
+    .searchform .live-search-list {
+        font-size: 14px;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        min-width: 200px;
+        z-index: 112;
+        max-height: 0;
+        transition: max-height 0.6s;
+    }
+
+    #header .searchform .button-wrap .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .searchform .btn i {
+        padding: 0 0.4rem;
+    }
+
+    .sidebar-overlay {
+        display: none;
+    }
+
+    .porto-section {
+        position: relative;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .flex-container {
+        display: flex;
+    }
+
+    .porto-heading>a {
+        color: inherit;
+        transition: color 0.3s;
+    }
+
+    div.wpcf7-response-output {
+        padding: 15px;
+        margin: 0 0 20px;
+        border: 1px solid transparent;
+    }
+
+    .footer {
+        font-size: 0.9em;
+        padding: 0;
+        position: relative;
+        clear: both;
+    }
+
+    .footer a:not(.btn) {
+        transition: color 0.2s ease-in-out, background-color 0.2s ease-in-out, border-color 0.2s ease-in-out;
+    }
+
+    .footer p {
+        font-size: 1em;
+    }
+
+    .footer form {
+        opacity: 0.85;
+    }
+
+    .payment-icons .payment-icon {
+        display: inline-flex;
+        vertical-align: middle;
+        margin: 0 1px 5px;
+        width: 55px;
+        height: 32px;
+        transition: opacity 0.25s;
+        filter: invert(1);
+        border-radius: 4px;
+        color: #000;
+        font-size: 43px;
+        padding-top: 2px;
+        align-items: center;
+        justify-content: center;
+        background-color: #D6D3CF;
+    }
+
+    .payment-icons .payment-icon:hover {
+        opacity: 0.7;
+    }
+
+    .payment-icons .stripe {
+        background-image: url(https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/images/payment-stripe.png);
+        background-size: 60% auto;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+
+    .paypal:before,
+    .verisign:before,
+    .visa:before {
+        font-family: "porto";
+        font-style: normal;
+        font-weight: normal;
+        speak: none;
+        display: inline-block;
+        text-decoration: inherit;
+        width: 1em;
+        margin-right: 0.1em;
+        text-align: center;
+        font-variant: normal;
+        text-transform: none;
+        line-height: 1em;
+        margin-left: 0.1em;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .paypal:before {
+        content: "\e926";
+    }
+
+    .verisign:before {
+        content: "\e927";
+    }
+
+    .visa:before {
+        content: "\e928";
+    }
+
+    .container-fluid:after,
+    .container-fluid:before {
+        content: none;
+    }
+
+    .page-wrapper {
+        position: relative;
+        left: 0;
+    }
+
+    @media (max-width:767px) {
+        .page-wrapper {
+            overflow: hidden;
+        }
+    }
+
+    .header-wrapper {
+        position: relative;
+    }
+
+    #main {
+        position: relative;
+        margin-left: auto;
+        margin-right: auto;
+        background: var(--porto-body-bg);
+    }
+
+    body.wide #main {
+        max-width: 100%;
+    }
+
+    #main.wide.column1 .main-content {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .main-content {
+        padding-top: 35px;
+        padding-bottom: 40px;
+    }
+
+    .no-breadcrumbs .main-content {
+        padding-top: 20px;
+    }
+
+    .clearfix {
+        overflow: visible;
+    }
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/css/part/header-shop.css ; media=all */
+@media all {
+
+    #header .my-account,
+    #header .my-wishlist,
+    #header .yith-woocompare-open {
+        color: var(--porto-header-link-color-regular, #999);
+    }
+
+    #header .my-account:hover,
+    #header .my-wishlist:hover,
+    #header .yith-woocompare-open:hover {
+        color: var(--porto-header-link-color-hover, #999);
+    }
+
+    #mini-cart .cart-subtotal,
+    #mini-cart .minicart-icon {
+        color: var(--porto-minicart-icon-color, #999);
+    }
+
+    .yith-woocompare-open .compare-icon {
+        position: relative;
+        margin-right: 5px;
+    }
+
+    .yith-woocompare-open .hicon-label {
+        font-size: 0.54em;
+    }
+
+    .yith-woocompare-open span {
+        display: inline-block;
+        vertical-align: middle;
+    }
+
+    .yith-woocompare-open>:last-child {
+        margin-right: 0;
+    }
+
+    #mini-cart .cart-head {
+        display: flex;
+        align-items: center;
+    }
+
+    #mini-cart {
+        display: inline-block;
+        position: relative;
+        white-space: normal;
+        vertical-align: middle;
+    }
+
+    #mini-cart .cart-head {
+        position: relative;
+        cursor: pointer;
+        justify-content: center;
+        font-size: 26px;
+    }
+
+    #mini-cart .cart-head:before {
+        content: "";
+        position: absolute;
+        top: 100%;
+        height: 15px;
+        left: 0;
+        width: 100%;
+        z-index: 1;
+    }
+
+    #mini-cart .cart-icon {
+        position: relative;
+    }
+
+    #mini-cart .cart-icon:after,
+    #mini-cart.minicart-text .cart-head:after {
+        content: "";
+        border-width: 1px 1px 0 0;
+        border-color: var(--porto-title-bgc);
+        border-style: solid;
+        background: var(--porto-normal-bg);
+        width: 14px;
+        height: 14px;
+        position: absolute;
+        top: calc(100% + 1px);
+        left: 50%;
+        margin-left: -7px;
+        transform: rotate(-45deg);
+        z-index: 1006;
+        display: none;
+        animation: arrowFadeInDown 0.2s ease-out;
+    }
+
+    #mini-cart.minicart-text .cart-icon:after {
+        content: none;
+    }
+
+    #mini-cart .minicart-icon {
+        display: block;
+        font-style: normal;
+        transition: 0.2s ease;
+    }
+
+    #mini-cart .cart-popup {
+        position: absolute;
+        width: 320px;
+        -webkit-backface-visibility: hidden;
+        z-index: 1005;
+        top: 100%;
+        margin-top: 8px;
+        right: 0;
+        padding: 0;
+        box-shadow: 0 5px 8px rgba(0, 0, 0, 0.15);
+        text-align: left;
+        display: none;
+        animation: menuFadeInDown 0.2s ease-out;
+    }
+
+    @media (max-width:767px) {
+        #mini-cart .cart-popup {
+            width: 300px;
+        }
+    }
+
+    #mini-cart .widget_shopping_cart_content {
+        padding: 10px 15px 5px;
+        font-weight: 700;
+        font-size: 0.8125rem;
+        line-height: 1.5;
+        border-radius: 0;
+        background: var(--porto-normal-bg);
+    }
+
+    #mini-cart .widget_shopping_cart li.empty {
+        text-align: center;
+        justify-content: center;
+        font-weight: 400;
+    }
+
+    #mini-cart li {
+        align-items: normal;
+    }
+
+    #mini-cart .cart_list {
+        min-height: 45px;
+        max-height: 300px;
+        margin: 0;
+    }
+
+    #mini-cart .total-count {
+        padding: 12px 10px;
+        border-bottom: solid 1px var(--porto-gray-2);
+    }
+
+    #mini-cart .total-count a {
+        color: var(--porto-heading-color);
+    }
+
+    #mini-cart .total-count a:hover {
+        text-decoration: underline;
+    }
+
+    #mini-cart .cart-items-text {
+        font-size: var(--porto-body-fs, 14px);
+    }
+
+    #mini-cart.simple .cart-items-text {
+        display: none;
+    }
+
+    #mini-cart .cart-subtotal {
+        font-size: 0.54em;
+        font-weight: 600;
+        text-align: left;
+        line-height: 1.2;
+    }
+
+    #mini-cart.minicart-text .cart-price {
+        display: block;
+    }
+
+    #mini-cart.minicart-offcanvas .cart-icon:after,
+    #mini-cart.minicart-offcanvas.minicart-text .cart-head:after {
+        content: none;
+    }
+
+    #mini-cart.minicart-offcanvas .cart-popup {
+        position: fixed;
+        top: 0;
+        height: 100%;
+        min-height: 100vh;
+        display: block;
+        margin-top: 0;
+        animation: none;
+    }
+
+    #mini-cart.minicart-offcanvas .widget_shopping_cart_content {
+        padding: 1.75rem 1.25rem 0.5rem;
+    }
+
+    .minicart-text .cart-icon {
+        margin-right: 0.35em;
+    }
+
+    #mini-cart.simple .cart-items {
+        box-shadow: -1px 1px 2px 0 rgba(0, 0, 0, 0.3);
+    }
+
+    #mini-cart .cart_list,
+    .minicart-offcanvas .widget_shopping_cart_content {
+        overflow-x: hidden;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    #mini-cart .cart_list::-webkit-scrollbar,
+    .minicart-offcanvas .widget_shopping_cart_content::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    .minicart-offcanvas .widget_shopping_cart_content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #mini-cart.minicart-offcanvas .widget_shopping_cart_content .cart_list {
+        flex: 1;
+        padding-right: 15px;
+        max-height: unset;
+    }
+
+    #mini-cart.minicart-offcanvas .widget_shopping_cart_content .cart_list::-webkit-scrollbar-thumb {
+        border-radius: 5px;
+        background: var(--porto-gray-2);
+    }
+
+    .minicart-offcanvas .widget_shopping_cart_content {
+        font-family: var(--porto-h3-ff, var(--porto-body-ff)), sans-serif;
+        height: 100%;
+    }
+
+    .minicart-offcanvas .cart-popup {
+        transform: translateX(105%);
+        transition: transform 0.35s;
+    }
+
+    .minicart-overlay {
+        position: fixed;
+        z-index: 1004;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        right: 0;
+        min-height: 100vh;
+        background: rgba(0, 0, 0, 0.4);
+        display: none;
+    }
+
+    .minicart-overlay svg {
+        position: absolute;
+        top: 1.25rem;
+        right: 340px;
+        width: 1.5rem;
+        height: 1.5rem;
+        cursor: pointer;
+    }
+
+    @media (max-width:767px) {
+        .minicart-overlay svg {
+            right: 320px;
+        }
+    }
+
+    #mini-cart .cart-items,
+    header .compare-count {
+        --porto-badge-size: 1.6em;
+        position: absolute;
+        right: calc(-1 * var(--porto-badge-size) / 2 + 0.2em);
+        top: -0.5em;
+        font-size: 0.385em;
+        font-weight: 600;
+        text-align: center;
+        width: var(--porto-badge-size);
+        height: var(--porto-badge-size);
+        line-height: var(--porto-badge-size);
+        border-radius: 50%;
+        overflow: hidden;
+        color: #fff;
+        background-color: #ff5b5b;
+    }
+
+    html.no-touch #mini-cart:hover .cart-head:after,
+    html.no-touch #mini-cart:hover .cart-icon:after,
+    html.no-touch #mini-cart:hover .cart-popup {
+        display: block;
+    }
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/uploads/sites/232/porto_styles/shortcodes.css ; media=all */
+@media all {
+    .porto-focus-slider {
+        cursor: pointer;
+    }
+
+    .container-fluid .top-row {
+        margin-left: calc(var(--porto-fluid-spacing) * -1);
+        margin-right: calc(var(--porto-fluid-spacing) * -1);
+    }
+
+    .vc_column_container>.vc_column-inner {
+        padding: 0;
+    }
+
+    .vc_row .vc_column_container>.wpb_wrapper.vc_column-inner {
+        padding-top: 0;
+    }
+
+    .porto-u-heading {
+        text-align: center;
+        margin-bottom: 17px;
+    }
+
+    .porto-u-heading .porto-u-main-heading h2 {
+        margin: 0;
+        padding: 0;
+        line-height: normal;
+    }
+
+    .porto-u-sub-heading {
+        margin: 0 auto;
+    }
+
+    .marquee {
+        white-space: nowrap;
+    }
+
+    .js-marquee-wrapper::after {
+        content: "";
+        clear: both;
+        display: block;
+    }
+
+    .porto-icon {
+        display: inline-block;
+        font-size: 32px;
+        height: 2em;
+        width: 2em;
+        text-align: center;
+        line-height: 2em;
+        box-sizing: content-box !important;
+    }
+
+    .porto-icon i {
+        line-height: inherit;
+    }
+
+    .porto-icon.none {
+        font-size: 35px;
+        height: 1em;
+        width: auto;
+        line-height: 1;
+    }
+
+    .porto-sicon-box .porto-icon {
+        transition: transform 0.3s, color 0.3s, background-color 0.3s linear;
+    }
+
+    .porto-sicon-title {
+        margin: 3px 0;
+    }
+
+    a.porto-sicon-box-link {
+        text-decoration: none;
+        border: none;
+        display: block;
+    }
+
+    .porto-sicon-box-link:hover>.porto-sicon-title {
+        color: inherit;
+    }
+
+    .porto-sicon-box.default-icon {
+        display: flex;
+        align-items: center;
+    }
+
+    .default-icon .porto-sicon-default .porto-icon {
+        margin-right: 15px;
+    }
+
+    h3.porto-sicon-title {
+        font-size: 1.4em;
+        font-weight: 400;
+        text-transform: none;
+        line-height: 1.2;
+    }
+
+    .porto-sicon-box {
+        margin-bottom: 20px;
+    }
+
+    .porto-sicon-box .porto-icon {
+        vertical-align: middle;
+    }
+
+    .porto-info-list {
+        padding-left: 0;
+    }
+
+    .porto-info-list li {
+        list-style: none;
+        line-height: 1.5;
+        padding-top: 0.5em;
+        padding-bottom: 0.5em;
+        display: flex;
+        align-items: center;
+    }
+
+    .porto-info-list .porto-info-icon {
+        margin-right: 18px;
+        line-height: 1.3;
+        position: relative;
+        top: 0.5px;
+    }
+
+    .porto-info-list .porto-info-list-item .porto-info-icon {
+        width: auto;
+        display: inline-block;
+    }
+
+    .porto-info-list-item-desc {
+        display: inline-block;
+    }
+
+    .porto-hotspot {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        background: #fb7070;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        line-height: 20px;
+        font-size: 8px;
+        cursor: pointer;
+    }
+
+    .porto-hotspot:before {
+        content: "";
+        position: absolute;
+        left: -10px;
+        right: -10px;
+        top: -10px;
+        bottom: -10px;
+    }
+
+    .porto-hotspot i {
+        color: #fff;
+        line-height: inherit;
+    }
+
+    .porto-gallery img {
+        display: block;
+        object-fit: cover;
+        width: 100%;
+    }
+
+    .porto-gallery figure {
+        overflow: hidden;
+        position: relative;
+        margin-bottom: 0;
+    }
+
+    .porto-gallery.porto-gallery-grid {
+        flex-wrap: wrap;
+    }
+
+    .porto-gallery.porto-gallery-grid.has-ccols-spacing>* {
+        padding-top: calc(var(--porto-el-spacing, var(--porto-grid-gutter-width)) / 2);
+        padding-bottom: calc(var(--porto-el-spacing, var(--porto-grid-gutter-width)) / 2);
+    }
+
+    .vc_btn3 {
+        display: inline-block;
+    }
+
+    .vc_btn3-container {
+        margin-bottom: 20px;
+    }
+
+    .vc_general.vc_btn3 {
+        border: 1px solid transparent;
+    }
+
+    .vc_btn3-container.vc_btn3-inline {
+        vertical-align: baseline;
+        display: inline-block;
+    }
+
+    .vc_btn3.vc_btn3-icon-right .vc_btn3-icon {
+        display: inline-block;
+        position: static;
+        font-size: inherit;
+        height: auto;
+        transform: none;
+        line-height: 1;
+        vertical-align: middle;
+    }
+
+    .vc_btn3.vc_btn3-icon-right:not(.vc_btn3-o-empty) .vc_btn3-icon {
+        padding-left: 7px;
+    }
+
+    .vc_btn3.vc_btn3-size-md.vc_btn3-icon-right,
+    .vc_btn3.vc_btn3-size-md.vc_btn3-icon-right:not(.vc_btn3-o-empty) {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .vc_btn3.vc_btn3-size-md.vc_btn3-icon-right:not(.vc_btn3-o-empty) .vc_btn3-icon {
+        padding-left: 5px;
+    }
+
+    .vc_btn3-container.vc_btn3-center {
+        text-align: center;
+    }
+
+    .vc_btn3-container.vc_btn3-left {
+        text-align: left;
+    }
+
+    .wpb_single_image.vc_align_left {
+        text-align: left;
+    }
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/css/theme_shop.css ; media=all */
+@media all {
+    .text-v-dark {
+        color: var(--porto-heading-color) !important;
+    }
+
+    .wcml-switcher {
+        position: relative;
+    }
+
+    .footer form {
+        opacity: 1;
+    }
+
+    #header .porto-wide-sub-menu .menu-item>a:hover {
+        text-decoration: underline;
+    }
+
+    #header .main-menu .popup {
+        left: -15px;
+        right: auto;
+    }
+
+    .price {
+        line-height: 1;
+        font-weight: 600;
+        font-size: 2.5714em;
+    }
+
+    .price {
+        color: var(--porto-color-price);
+    }
+
+    .product-image {
+        display: block;
+        position: relative;
+        border: none;
+        width: 100%;
+        padding: 0;
+    }
+
+    .product-image:hover {
+        z-index: 1;
+    }
+
+    .product-image img {
+        display: inline-block;
+        width: 100%;
+        height: auto;
+        transition: opacity 0.3s, transform 2s cubic-bezier(0, 0, 0.44, 1.18);
+        transform: translateZ(0);
+    }
+
+    .product-image .labels {
+        line-height: 1;
+        color: #fff;
+        font-weight: 600;
+        text-transform: uppercase;
+        position: absolute;
+        z-index: 2;
+        top: 0.8em;
+        font-size: 0.625rem;
+        left: 0.8em;
+        text-align: center;
+    }
+
+    .product-image .labels .onhot {
+        padding: 5px 11px;
+        margin-bottom: 5px;
+    }
+
+    .product-image {
+        background: var(--porto-normal-bg);
+    }
+
+    .product-image .labels .onhot {
+        background: var(--porto-hot-color, #62b959);
+        color: var(--porto-hot-color-inverse, #fff);
+    }
+
+    .product-image .yith-compare,
+    .yith-wcwl-add-to-wishlist a,
+    .yith-wcwl-add-to-wishlist span:not(.yith-wcwl-tooltip) {
+        position: relative;
+        display: inline-block;
+        cursor: pointer;
+        font-size: inherit;
+        text-align: center;
+        vertical-align: top;
+        transition: opacity 0.25s, visibility 0.25s, background-color 0.25s, color 0.25s, border-color 0.25s, left 0.25s, right 0.25s;
+        background-color: var(--porto-shop-add-links-bg-color);
+        border: 1px solid var(--porto-shop-add-links-border-color, transparent);
+        color: var(--porto-shop-add-links-color, #212529);
+    }
+
+    .yith-wcwl-add-to-wishlist a:before,
+    .yith-wcwl-add-to-wishlist span:before {
+        display: inline-block;
+    }
+
+    .product-image .yith-compare:hover,
+    .yith-wcwl-add-to-wishlist a:hover {
+        background-color: var(--porto-primary-color);
+        border-color: var(--porto-primary-color);
+        color: var(--porto-primary-color-inverse, #fff);
+    }
+
+    .yith-wcwl-add-to-wishlist {
+        margin-top: 0;
+        line-height: 1;
+        vertical-align: top;
+    }
+
+    .yith-wcwl-add-to-wishlist a,
+    .yith-wcwl-add-to-wishlist span:not(.yith-wcwl-tooltip) {
+        width: 36px;
+        height: 36px;
+        line-height: 34px;
+        padding: 0;
+        text-indent: -9999em;
+    }
+
+    .yith-wcwl-add-to-wishlist a:before,
+    .yith-wcwl-add-to-wishlist span:not(.yith-wcwl-tooltip):before {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 0;
+        text-indent: 0;
+        font-size: 1rem;
+        vertical-align: middle;
+        font-family: "Porto";
+    }
+
+    .yith-wcwl-add-to-wishlist .add_to_wishlist:before {
+        content: "\e889";
+    }
+
+    .yith-wcwl-add-to-wishlist .yith-wcwl-icon-svg {
+        display: none;
+    }
+
+    .products-container {
+        list-style: none;
+    }
+
+    ul.product_list_widget {
+        list-style: none outside;
+        padding: 0;
+        margin: -0.5rem 0;
+        border-width: 0 !important;
+    }
+
+    ul.product_list_widget li {
+        display: flex;
+        align-items: center;
+        border-width: 0;
+        position: relative;
+        padding: 0.5rem 0;
+    }
+
+    ul.cart_list li.empty {
+        padding-left: 0;
+    }
+
+    .widget_shopping_cart {
+        color: var(--porto-body-color);
+    }
+
+    #header .my-account,
+    #header .my-wishlist,
+    #header .yith-woocompare-open {
+        display: inline-block;
+        font-size: 26px;
+        vertical-align: middle;
+    }
+
+    #header .my-wishlist,
+    #header .yith-woocompare-open {
+        position: relative;
+    }
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/css/part/yit-compare.css ; media=all */
+@media all {
+    .product-image .yith-compare {
+        position: absolute;
+        top: 55px;
+        right: 15px;
+        padding: 0;
+        text-indent: -9999px;
+        border-radius: 18px;
+    }
+
+    .product-image .yith-compare:before {
+        width: 100%;
+        text-indent: 0;
+    }
+
+    .yith-compare.porto-tb-woo-link {
+        position: static;
+        top: auto;
+        right: auto;
+        text-indent: unset;
+        font-size: var(--porto-fs, 22px);
+        border-radius: 0;
+        background: none;
+        border: none;
+    }
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/css/theme_wpb.css ; media=all */
+@media all {
+    .vc_row.no-padding {
+        --bs-gutter-x: 0px;
+    }
+
+    .header-builder-p .vc_row.vc_row-flex>.vc_column_container>.vc_column-inner {
+        z-index: auto;
+    }
+
+    .header-builder-p .vc_column-inner {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .header-builder-p .vc_column-inner>:not(.vc_row) {
+        margin-right: 0.875rem;
+    }
+
+    .header-builder-p .vc_column-inner>:last-child {
+        margin-right: 0;
+    }
+
+    .header-builder-p .vc_column-inner>.vc_row {
+        width: calc(100% + var(--porto-grid-gutter-width));
+    }
+
+    .header-builder-p .vc_row-flex>.vc_column_container>.vc_column-inner {
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+
+    .header-builder-p .porto-block .porto-block .vc_column-inner {
+        display: block;
+    }
+
+    .header-builder-p .porto-block .porto-block .vc_column-inner>* {
+        margin-right: 0;
+    }
+
+    .vc_column_container.flex-1 {
+        flex: 1;
+    }
+
+    .vc_column_container.flex-auto {
+        width: auto;
+        flex: none;
+    }
+
+    .vc_column_container.flex-1:last-of-type .vc_column-inner {
+        justify-content: flex-end;
+    }
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/uploads/sites/232/porto_styles/dynamic_style.css ; media=all */
+@media all {
+    #header .porto-view-switcher:first-child>li.menu-item:first-child>a {
+        padding-left: 0;
+    }
+
+    .mega-menu.menu-hover-underline>li.menu-item>a:before {
+        margin-left: 16px;
+        margin-right: 16px;
+    }
+
+    @media (max-width:1299px) {
+        .mega-menu.menu-hover-underline>li.menu-item>a:before {
+            margin-left: 14px;
+            margin-right: 14px;
+        }
+    }
+
+    @media (min-width:768px) and (max-width:1299px) {
+        #header .searchform input {
+            width: 318px;
+        }
+    }
+
+    @media all and (-ms-high-contrast:none),
+    (-ms-high-contrast:active) {
+        #mini-cart .cart-head {
+            height: 30px;
+        }
+    }
+
+    #mini-cart .cart_list::-webkit-scrollbar-thumb,
+    .minicart-offcanvas .widget_shopping_cart_content::-webkit-scrollbar-thumb {
+        border-radius: 3px;
+        background: rgba(204, 204, 204, 0.5);
+    }
+
+    .footer .wysija-input {
+        border-radius: 30px 0 0 30px;
+        padding-left: 1rem;
+    }
+
+    @media (min-width:1300px) {
+        .ccols-xl-4>* {
+            --porto-cw: 25%;
+        }
+
+        .ccols-xl-6>* {
+            --porto-cw: 16.6666%;
+        }
+    }
+
+    @media (max-width:1299px) {
+        .mega-menu>li.menu-item>a {
+            padding: 9px 9px 8px;
+        }
+    }
+
+    hr {
+        background: rgba(0, 0, 0, .08);
+    }
+
+    input[type="email"],
+    input[type="text"],
+    .form-control {
+        background-color: #fff;
+        color: #777;
+        border-color: var(--porto-input-bc);
+    }
+
+    .star-rating:before {
+        color: rgba(0, 0, 0, 0.16);
+    }
+
+    .product-image {
+        border: 1px solid #f4f4f4;
+    }
+
+    .header-wrapper .separator {
+        border-left-color: rgba(0, 0, 0, .04);
+    }
+
+    #header .searchform {
+        border-color: #eeeeee;
+    }
+
+    #header .searchform {
+        background: #ffffff;
+    }
+
+    #header .main-menu .wide .popup>.inner {
+        background-color: #ffffff;
+    }
+
+    #header .main-menu>li.menu-item>a {
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 20px;
+        color: var(--porto-primary-color);
+        padding: 10px 16px 10px 16px;
+    }
+
+    #header .main-menu>li.menu-item:hover>a {
+        background-color: transparent;
+        color: #ffffff;
+    }
+
+    #header .porto-wide-sub-menu a {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 24px;
+    }
+
+    #header .porto-wide-sub-menu>li>a {
+        font-weight: 700;
+        --porto-heading-color: #333333;
+    }
+
+    #header .main-menu .wide .popup {
+        border-width: 0;
+    }
+
+    #header .porto-view-switcher>li.menu-item:before,
+    #header .porto-view-switcher>li.menu-item>a {
+        color: #777777;
+    }
+
+    #header .porto-view-switcher>li.menu-item>a {
+        background-color: transparent;
+    }
+
+    #header .porto-view-switcher .narrow ul.sub-menu {
+        background: #ffffff;
+    }
+
+    #header .porto-view-switcher .narrow li.menu-item>a {
+        color: #777777;
+    }
+
+    #header .porto-view-switcher .narrow li.menu-item:hover>a {
+        color: #777777;
+        background: #f3f3f3;
+    }
+
+    #header .searchform input::placeholder {
+        color: #555555;
+    }
+
+    #header .searchform button {
+        color: #333333;
+    }
+
+    #header .advanced-search-layout .search-toggle:after {
+        border-bottom-color: #cccccc;
+    }
+
+    @media (max-width:991px) {
+        #header .advanced-search-layout .searchform {
+            border-color: #cccccc;
+        }
+    }
+
+    #header .mobile-toggle {
+        color: #ffffff;
+        background-color: #698a9f;
+        margin-right: .5rem;
+    }
+
+    @media (max-width:1299px) {
+        #header .main-menu>li.menu-item>a {
+            padding: 9px 14px 9px 14px;
+        }
+    }
+
+    .page-wrapper {
+        transition: left .3s;
+    }
+
+    .share-links a,
+    .mega-menu:not(:hover)>li.menu-item:hover>a {
+        background-color: #698a9f;
+    }
+
+    .popup .sub-menu {
+        text-transform: none;
+    }
+
+    .footer .share-links a:not(:hover) {
+        color: #525252;
+    }
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/plugins/porto-functionality/builders/assets/type-builder.css ; media=all */
+@media all {
+    .porto-tb-item {
+        margin-bottom: var(--porto-el-spacing, var(--porto-grid-gutter-width, 20px));
+    }
+
+    .porto-tb-featured-image {
+        overflow: hidden;
+        position: relative;
+    }
+
+    .porto-tb-featured-image .img-thumbnail {
+        display: block;
+    }
+
+    .porto-tb-featured-image img {
+        display: block;
+        width: 100%;
+    }
+
+    .porto-tb-featured-image:hover {
+        z-index: auto;
+    }
+
+    .tb-image-type-hover {
+        position: relative;
+    }
+
+    .tb-image-type-hover .hover-image {
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+        right: 0;
+        object-fit: cover;
+        transition: opacity 0.3s, transform 2s cubic-bezier(0, 0, 0.44, 1.18);
+        opacity: 0;
+    }
+
+    .tb-image-type-hover:hover .hover-image {
+        opacity: 1;
+        transform: scale(1.1, 1.1) translateZ(0);
+    }
+
+    .tb-woo-price .price {
+        display: block;
+    }
+
+    .porto-img-zoom img {
+        transition: transform 1s, opacity 1s;
+        opacity: 1;
+    }
+
+    .porto-img-zoom:hover img {
+        transform: scale(1.1, 1.1) translateZ(0);
+        opacity: 0.9;
+    }
+
+    .tb-hover-content,
+    .tb-hover-content .porto-tb-link {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 4;
+    }
+
+    .tb-hover-content {
+        background: rgba(255, 255, 255, 0.8);
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        height: 100%;
+    }
+
+    .tb-hover-content {
+        transition: transform 0.4s, opacity 0.3s;
+        opacity: 0;
+    }
+
+    .porto-tb-item:hover .tb-hover-content {
+        opacity: 1;
+    }
+
+    .tb-hover-content>* {
+        position: relative;
+        z-index: 1;
+    }
+
+    .tb-hover-content .porto-tb-link {
+        z-index: auto;
+    }
+
+    .porto-tb-icon-left i {
+        margin-right: 0.25rem;
+    }
+
+    .porto-tb-woo-link {
+        display: inline-block;
+        cursor: pointer;
+        color: var(--porto-dark-color, #222529);
+        line-height: 1.8;
+        text-decoration: none;
+        transition: transform 0.3s, opacity 0.3s, background-color 0.3s, border-color 0.3s, color 0.3s;
+    }
+
+    .porto-tb-woo-link:hover {
+        color: var(--porto-primary-color);
+    }
+
+    .porto-tb-woo-link a {
+        color: inherit;
+    }
+
+    .porto-tb-wishlist.hide-title a,
+    .porto-tb-wishlist.hide-title span:not(.yith-wcwl-tooltip) {
+        font-size: 0;
+        letter-spacing: 0;
+    }
+
+    .porto-tb-wishlist.hide-title a:before,
+    .porto-tb-wishlist.hide-title span:not(.yith-wcwl-tooltip):before {
+        font-size: var(--porto-fs, 22px);
+    }
+
+    .porto-tb-wishlist a,
+    .porto-tb-wishlist span:not(.yith-wcwl-tooltip) {
+        text-indent: 0;
+        border: none;
+        width: auto;
+        height: auto;
+        line-height: inherit;
+        background: none;
+        border: none;
+        color: inherit;
+        transition: none;
+    }
+
+    .porto-tb-wishlist a:before,
+    .porto-tb-wishlist span:not(.yith-wcwl-tooltip):before {
+        position: static;
+        font-size: inherit;
+    }
+
+    .porto-tb-wishlist .yith-wcwl-add-to-wishlist {
+        line-height: var(--porto-lh, 1);
+    }
+
+    .porto-tb-wishlist a:hover,
+    .porto-tb-wishlist span:hover {
+        background: none;
+        color: inherit;
+        border: none;
+    }
+
+    .porto-tb-meta {
+        display: inline-block;
+    }
+
+    .porto-tb-meta a {
+        color: inherit;
+    }
+
+    .porto-tb-meta a:hover {
+        color: var(--porto-primary-color);
+    }
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/css/theme/blog/single-post/modern.css ; media=all */
+@media all {
+    .entry-title {
+        margin-bottom: 0;
+    }
+}
+
+/*! CSS Used from: Embedded */
+.screen-reader-text {
+    border: 0;
+    clip-path: inset(50%);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+    word-wrap: normal !important;
+}
+
+.vc_custom_1724969707799 {
+    margin-bottom: 1.125rem !important;
+}
+
+.vc_custom_1725335731501 {
+    margin-bottom: 4.8rem !important;
+}
+
+.vc_custom_1724823066716 {
+    margin-bottom: 20px !important;
+}
+
+.vc_custom_1724823075489 {
+    margin-bottom: 20px !important;
+}
+
+.vc_custom_1724823543472 {
+    margin-bottom: 20px !important;
+}
+
+.vc_custom_1724823551457 {
+    margin-bottom: 20px !important;
+}
+
+.vc_custom_1724823559203 {
+    margin-bottom: 20px !important;
+}
+
+.vc_custom_1725329964456 {
+    margin-top: 2.5rem !important;
+    margin-bottom: 1.4375rem !important;
+    border-top-width: 1px !important;
+    padding-top: 3.4375rem !important;
+    border-top-style: solid !important;
+    border-color: var(--porto-tertiary-color) !important;
+}
+
+.vc_custom_1725334456654 {
+    margin-top: 1.875rem !important;
+    margin-bottom: 1.4375rem !important;
+    border-top-width: 1px !important;
+    padding-top: 3.4375rem !important;
+    border-top-style: solid !important;
+    border-color: var(--porto-tertiary-color) !important;
+}
+
+.vc_custom_1725334612399 {
+    margin-top: 2.55rem !important;
+    margin-bottom: 2.9375rem !important;
+}
+
+.vc_custom_1750123318651 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1724977648842 {
+    margin-bottom: 25px !important;
+}
+
+.vc_custom_1724977691667 {
+    margin-bottom: 7px !important;
+}
+
+.vc_custom_1725335052862 {
+    margin-top: 3.1875rem !important;
+    margin-bottom: 1.75rem !important;
+    border-top-width: 1px !important;
+    padding-top: 3.4375rem !important;
+    border-top-style: solid !important;
+    border-color: var(--porto-tertiary-color) !important;
+}
+
+.vc_custom_1725335355592 {
+    margin-top: 2.5rem !important;
+    margin-bottom: 1.95rem !important;
+    border-top-width: 1px !important;
+    padding-top: 3.4375rem !important;
+    border-top-style: solid !important;
+    border-color: var(--porto-tertiary-color) !important;
+}
+
+.vc_custom_1720738540234 {
+    background-color: #f2f1ef !important;
+}
+
+.vc_custom_1725335525031 {
+    margin-top: 3.75rem !important;
+    margin-bottom: 1.4375rem !important;
+    border-top-width: 1px !important;
+    padding-top: 3.4375rem !important;
+    border-top-style: solid !important;
+    border-color: var(--porto-tertiary-color) !important;
+}
+
+.vc_custom_1725335598772 {
+    margin-top: 1.875rem !important;
+    margin-bottom: 3.75rem !important;
+}
+
+.vc_custom_1725335670663 {
+    margin-top: 2.5rem !important;
+    margin-bottom: 3.5625rem !important;
+}
+
+.vc_custom_1720748154537 {
+    margin-top: 0px !important;
+    margin-right: 6px !important;
+    margin-bottom: 11px !important;
+}
+
+.vc_custom_1720748161225 {
+    margin-bottom: 11px !important;
+    padding-top: 3px !important;
+    padding-right: 3px !important;
+    padding-bottom: 3px !important;
+    padding-left: 3px !important;
+    background-color: var(--porto-dark-color) !important;
+}
+
+.vc_custom_1725316121048 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1724979675332 {
+    margin-bottom: 20px !important;
+}
+
+.vc_custom_1741115359643 {
+    margin-bottom: 0px !important;
+}
+
+@media (max-width:991px) {
+    .vc_custom_1725335731501 {
+        margin-bottom: 3.125rem !important;
+    }
+}
+
+@media (max-width:767px) {
+    .vc_custom_1725335731501 {
+        margin-bottom: 2.1rem !important;
+    }
+}
+
+.wpb_custom_93abebdfb3710299cc4484a9f3a1f646 .wpb_wrapper img {
+    width: 100%;
+}
+
+.wpb_custom_93abebdfb3710299cc4484a9f3a1f646 .wpb_wrapper img {
+    height: 100%;
+}
+
+.wpb_custom_3cf03a9741e299c2b6fcb29b057f7acf .wpb_wrapper img {
+    width: 100%;
+}
+
+.wpb_custom_3cf03a9741e299c2b6fcb29b057f7acf .wpb_wrapper img {
+    height: 100%;
+}
+
+.wpb_custom_f9e201b067c43d2d907a06af936b7341 .wpb_wrapper img {
+    width: 100%;
+}
+
+.wpb_custom_f9e201b067c43d2d907a06af936b7341 .wpb_wrapper img {
+    height: 100%;
+}
+
+@media (max-width:767px) {
+    .vc_custom_1725329964456 {
+        margin-top: 1.35rem !important;
+        padding-top: 2.4rem !important;
+    }
+}
+
+.wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-nav:not(.disabled) {
+    display: block !important;
+}
+
+@media (max-width:767px) {
+    .wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-nav:not(.disabled) {
+        display: none !important;
+    }
+}
+
+.wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-nav button {
+    font-size: 27px !important;
+    line-height: 27px !important;
+}
+
+.wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-nav button {
+    width: 40px !important;
+}
+
+.wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-nav button {
+    height: 40px !important;
+}
+
+.wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-carousel:not(.show-nav-title) .owl-nav button.owl-prev {
+    left: 1.5rem !important;
+}
+
+.wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-carousel:not(.show-nav-title) .owl-nav button.owl-next {
+    right: 1.5rem !important;
+}
+
+.wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-dots {
+    bottom: -0.5rem !important;
+}
+
+.wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-dots {
+    left: 50% !important;
+}
+
+.wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-dots:not(.disabled) {
+    display: none !important;
+}
+
+@media (max-width:767px) {
+    .wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-dots:not(.disabled) {
+        display: block !important;
+    }
+}
+
+@media (max-width:767px) {
+    .vc_custom_1725334456654 {
+        margin-top: 2.8rem !important;
+        margin-bottom: 1.4375rem !important;
+        padding-top: 2.4375rem !important;
+        padding-bottom: 1.4375rem !important;
+    }
+}
+
+.wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-nav:not(.disabled) {
+    display: block !important;
+}
+
+@media (max-width:767px) {
+    .wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-nav:not(.disabled) {
+        display: none !important;
+    }
+}
+
+.wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-nav button {
+    font-size: 27px !important;
+    line-height: 27px !important;
+}
+
+.wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-nav button {
+    width: 40px !important;
+}
+
+.wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-nav button {
+    height: 40px !important;
+}
+
+.wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-carousel:not(.show-nav-title) .owl-nav button.owl-prev {
+    left: 1.5rem !important;
+}
+
+.wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-carousel:not(.show-nav-title) .owl-nav button.owl-next {
+    right: 1.5rem !important;
+}
+
+.wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-dots {
+    bottom: -1.1rem !important;
+}
+
+.wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-dots {
+    left: 50% !important;
+}
+
+.wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-dots:not(.disabled) {
+    display: none !important;
+}
+
+@media (max-width:767px) {
+    .wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-dots:not(.disabled) {
+        display: block !important;
+    }
+}
+
+@media (max-width:767px) {
+    .vc_custom_1725334612399 {
+        margin-top: 3.44rem !important;
+        margin-bottom: 1.9375rem !important;
+    }
+}
+
+@media (max-width:991px) {
+    .vc_custom_1725335052862 {
+        margin-top: 1.4375rem !important;
+    }
+}
+
+@media (max-width:767px) {
+    .vc_custom_1725335052862 {
+        margin-top: 0.13rem !important;
+        padding-top: 2.4375rem !important;
+    }
+}
+
+.wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-nav:not(.disabled) {
+    display: block !important;
+}
+
+@media (max-width:767px) {
+    .wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-nav:not(.disabled) {
+        display: none !important;
+    }
+}
+
+.wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-nav button {
+    font-size: 27px !important;
+    line-height: 27px !important;
+}
+
+.wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-nav button {
+    width: 40px !important;
+}
+
+.wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-nav button {
+    height: 40px !important;
+}
+
+.wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-nav {
+    top: 45% !important;
+}
+
+.wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-carousel:not(.show-nav-title) .owl-nav button.owl-prev {
+    left: 1.5rem !important;
+}
+
+.wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-carousel:not(.show-nav-title) .owl-nav button.owl-next {
+    right: 1.5rem !important;
+}
+
+.wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-dots {
+    bottom: -1.2rem !important;
+}
+
+.wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-dots {
+    left: 50% !important;
+}
+
+.wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-dots:not(.disabled) {
+    display: none !important;
+}
+
+@media (max-width:767px) {
+    .wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-dots:not(.disabled) {
+        display: block !important;
+    }
+}
+
+@media (max-width:767px) {
+    .vc_custom_1725335355592 {
+        margin-top: 3.644rem !important;
+        padding-top: 2.4rem !important;
+    }
+}
+
+@media (max-width:767px) {
+    .vc_custom_1725335525031 {
+        margin-top: 4.8rem !important;
+        padding-top: 2.4rem !important;
+    }
+}
+
+@media (max-width:767px) {
+    .vc_custom_1725335598772 {
+        margin-top: 2.8rem !important;
+        margin-bottom: 2.75rem !important;
+    }
+}
+
+@media (max-width:767px) {
+    .vc_custom_1725335670663 {
+        margin-top: 2.7rem !important;
+        margin-bottom: 2.5rem !important;
+    }
+}
+
+.wpb_custom_0e3e488531e03a9ff0d3ab8e3c7db6ed .wpb_wrapper img {
+    width: 100%;
+}
+
+.wpb_custom_0e3e488531e03a9ff0d3ab8e3c7db6ed .wpb_wrapper img {
+    height: 100%;
+}
+
+.wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-nav:not(.disabled) {
+    display: block !important;
+}
+
+@media (max-width:767px) {
+    .wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-nav:not(.disabled) {
+        display: none !important;
+    }
+}
+
+.wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-nav button {
+    font-size: 27px !important;
+    line-height: 27px !important;
+}
+
+.wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-nav button {
+    width: 40px !important;
+}
+
+.wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-nav button {
+    height: 40px !important;
+}
+
+.wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-nav {
+    top: 51.4% !important;
+}
+
+.wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-carousel:not(.show-nav-title) .owl-nav button.owl-prev {
+    left: 1.5rem !important;
+}
+
+.wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-carousel:not(.show-nav-title) .owl-nav button.owl-next {
+    right: 1.5rem !important;
+}
+
+.wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-dots {
+    bottom: -3.5rem !important;
+}
+
+@media (max-width:575px) {
+    .wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-dots {
+        bottom: -3.8rem !important;
+    }
+}
+
+.wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-dots {
+    left: 50% !important;
+}
+
+.wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-dots:not(.disabled) {
+    display: none !important;
+}
+
+@media (max-width:767px) {
+    .wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-dots:not(.disabled) {
+        display: block !important;
+    }
+}
+
+.wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-nav button {
+    border-radius: 50% !important;
+    color: var(--porto-dark-color) !important;
+    background-color: var(--porto-light-color) !important;
+}
+
+.wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-dots:not(.disabled) {
+    transform: translateX(-50%) !important;
+}
+
+.wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-dot span {
+    background-color: rgba(17, 17, 17, 0.1) !important;
+}
+
+.wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-dot.active span,
+.wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-dot:hover span {
+    background-color: #111111 !important;
+}
+
+.wpb_custom_776e447506a2264875e6cc3d77769a7c .owl-item:not(.active) {
+    opacity: 0.5;
+}
+
+.wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-nav button {
+    border-radius: 50% !important;
+    color: var(--porto-dark-color) !important;
+    background-color: var(--porto-light-color) !important;
+}
+
+.wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-dots:not(.disabled) {
+    transform: translateX(-50%) !important;
+}
+
+.wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-dot span {
+    background-color: rgba(17, 17, 17, 0.1) !important;
+}
+
+.wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-dot.active span,
+.wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-dot:hover span {
+    background-color: #111111 !important;
+}
+
+.wpb_custom_f952a0ac85cdd84552d9dd7cfe5239ef .owl-item:not(.active) {
+    opacity: 0.5;
+}
+
+.wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-nav button {
+    border-radius: 50% !important;
+    color: var(--porto-dark-color) !important;
+    background-color: var(--porto-light-color) !important;
+}
+
+.wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-dots:not(.disabled) {
+    transform: translateX(-50%) !important;
+}
+
+.wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-dot span {
+    background-color: rgba(17, 17, 17, 0.1) !important;
+}
+
+.wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-dot.active span,
+.wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-dot:hover span {
+    background-color: var(--porto-dark-color) !important;
+}
+
+.wpb_custom_5116ce6830e874e771e07619f5cc744e .owl-item:not(.active) {
+    opacity: 0.5;
+}
+
+.wpb_custom_31f6a9b5fd52d9161dc79ce1fa88c821 {
+    --porto-el-spacing: 20px;
+}
+
+.wpb_custom_31f6a9b5fd52d9161dc79ce1fa88c821 .fill .centered-icon {
+    font-size: 35px;
+    background-color: rgba(33, 37, 41, 0);
+    color: #ffffff;
+}
+
+.wpb_custom_0e3e488531e03a9ff0d3ab8e3c7db6ed .wpb_wrapper img {
+    object-fit: cover;
+}
+
+.wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-nav button {
+    border-radius: 50% !important;
+    color: var(--porto-dark-color) !important;
+    background-color: var(--porto-light-color) !important;
+}
+
+.wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-dots:not(.disabled) {
+    transform: translateX(-50%) !important;
+}
+
+.wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-dot span {
+    background-color: rgba(17, 17, 17, 0.1) !important;
+}
+
+.wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-dot.active span,
+.wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-dot:hover span {
+    background-color: #111111 !important;
+}
+
+.wpb_custom_be68b091d828ae9d29d1a6b6a20a5175 .owl-item:not(.active) {
+    opacity: 0.5;
+}
+
+#header .currency-switcher>li.menu-item>a {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: -0.035em;
+    color: #3e3e3e;
+}
+
+#header .currency-switcher>li.menu-item:hover>a {
+    color: #36393d;
+}
+
+#header .view-switcher>li.menu-item>a {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: -0.035em;
+    color: #3e3e3e;
+}
+
+#header .view-switcher>li.menu-item:hover>a {
+    color: #36393d;
+}
+
+.wpb_style_f6282cfa4a495d65f67761c59856039f#mini-cart .cart-subtotal {
+    font-size: 0;
+}
+
+.wpb_style_f6282cfa4a495d65f67761c59856039f#mini-cart .cart-price {
+    font-size: 14px;
+    color: var(--porto-dark-color);
+}
+
+.wpb_style_ab8e22683bdd25e25d33ad7afde00270#mini-cart .cart-head {
+    font-size: 23px;
+}
+
+#header .mobile-toggle {
+    font-size: 19px;
+    background-color: var(--porto-light-color);
+    color: var(--porto-dark-color);
+}
+
+#header .mobile-toggle {
+    font-size: 19px;
+    background-color: var(--porto-light-color);
+    color: var(--porto-dark-color);
+}
+
+.porto-posts-grid .owl-carousel.porto-carousel .owl-nav button {
+    transition: color .3s, background-color .3s;
+}
+
+.porto-posts-grid .owl-carousel.porto-carousel .owl-nav button:hover {
+    background-color: var(--porto-color-dark) !important;
+    color: #fff !important;
+}
+
+.img-full a,
+.img-full .wpb_wrapper,
+.img-full .vc_single_image-wrapper {
+    display: block;
+    height: 100%;
+    width: 100%;
+}
+
+.img-height-equal>.wpb_wrapper>* {
+    height: calc((100% - 40px) / 3);
+}
+
+.custom-hotspot i::before {
+    box-shadow: 0 0 6px 0 rgb(17, 17, 17);
+    border-radius: 50%;
+    margin: 0;
+}
+
+.custom-hotspot .porto-hotspot-icon {
+    z-index: 1;
+}
+
+.custom-hotspot.porto-hotspot::before {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: #F2F1EF;
+    border-radius: 50%;
+    animation: zooming 2s infinite;
+}
+
+.custom-hotspot {
+    transition: transform .3s;
+}
+
+.custom-hotspot:hover {
+    transform: scale(1.1) translateZ(0);
+}
+
+.custom-video .mejs-video,
+.custom-video video {
+    height: auto !important;
+    aspect-ratio: 911/350;
+}
+
+.custom-video video {
+    object-fit: cover;
+}
+
+.custom-video .mejs-controls {
+    display: none;
+}
+
+.custom-video .wp-video {
+    width: 1920px !important;
+}
+
+.mega-menu .wide .popup {
+    box-shadow: 0 0 2px 2px rgba(0, 0, 0, 0.1);
+}
+
+.mega-menu .wpb_text_column ul li {
+    margin-bottom: 0.94rem;
+}
+
+.mega-menu .wpb_text_column ul li a {
+    color: inherit;
+}
+
+.mega-menu .wpb_text_column ul li:hover a {
+    color: var(--porto-secondary-color);
+}
+
+.mega-menu .menu-block .vc_btn3.custom-pt-btn {
+    min-width: 13.4375rem;
+    display: inline-flex;
+    align-items: center;
+}
+
+.mega-menu .menu-block .btn-long .vc_btn3.custom-pt-btn {
+    min-width: 14.0625rem;
+}
+
+.mega-menu .menu-block .vc_btn3 i {
+    flex: 1;
+    text-align: right;
+}
+
+.marquee {
+    width: 10000px !important;
+    white-space: nowrap;
+    transform: translate(0);
+    animation: 193.079s linear 0s infinite normal none running marqueeAnimation;
+}
+
+/*! CSS Used from: Embedded */
+[data-wpr-lazyrender] {
+    content-visibility: auto;
+}
+
+/*! CSS Used from: Embedded */
+.vc_custom_1725540879459 {
+    padding-top: 3px !important;
+    padding-bottom: 3px !important;
+    background-color: #F0EBE2 !important;
+}
+
+.vc_custom_1725157014811 {
+    padding-top: 15px !important;
+    padding-bottom: 14px !important;
+}
+
+.vc_custom_1724821424568 {
+    padding-top: 12px !important;
+    padding-bottom: 12px !important;
+}
+
+.vc_custom_1720497400558 {
+    margin-right: 6px !important;
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1720497656528 {
+    margin-top: -4px !important;
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1730955663582 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1728952330923 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725259899323 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1728952320670 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725252347208 {
+    border-top-width: 1px !important;
+    border-top-style: solid !important;
+    border-color: var(--porto-tertiary-color) !important;
+}
+
+.vc_custom_1725252336512 {
+    border-top-width: 1px !important;
+    border-top-style: solid !important;
+    border-color: var(--porto-tertiary-color) !important;
+}
+
+.vc_custom_1725252430512 {
+    margin-right: 3.06vw !important;
+}
+
+.vc_custom_1724821187990 {
+    padding-top: 14px !important;
+    padding-bottom: 14px !important;
+}
+
+.vc_custom_1724821187990 {
+    padding-top: 14px !important;
+    padding-bottom: 14px !important;
+}
+
+#header .wpb_custom_bea73d9d80b428d07c83167ab017afd3 .narrow li.menu-item>a {
+    font-size: 12px;
+    padding-top: 0px;
+    padding-right: 9px;
+    padding-bottom: 0px;
+    padding-left: 9px;
+}
+
+#header .wpb_custom_bea73d9d80b428d07c83167ab017afd3 .narrow ul.sub-menu {
+    padding-top: 8px;
+    padding-right: 0px;
+    padding-bottom: 8px;
+    padding-left: 0px;
+}
+
+#header .wpb_custom_bea73d9d80b428d07c83167ab017afd3 .narrow li.menu-item>a {
+    color: #3e3e3e;
+}
+
+.wpb_custom_c54e88c230eb6c189d52e0cbaa4d1bd6 .porto-u-sub-heading {
+    font-size: 13px;
+}
+
+#header .wpb_custom_bc6c66f083c6a6659f49d46d4e9746ef form.searchform {
+    width: 320px;
+}
+
+.porto-sicon-box.wpb_custom_6b2bd5d304fe6de346036c64545ac10c .porto-icon {
+    margin-right: 5px;
+}
+
+.porto-sicon-box.wpb_custom_01dbe655d4a5944da6fc49fd7db9de18 .porto-icon {
+    margin-right: 5px;
+}
+
+.wpb_custom_00ce81da3c0075b32c0b786012f67a32 span.hicon-label {
+    font-size: 14px;
+}
+
+.porto-sicon-box.wpb_custom_768e3eb26ed829d7d87e45d06ae3b506 .porto-icon {
+    margin-right: 5px;
+}
+
+#header .wpb_custom_9d2f34050208c7bf0edcec2a5d75a8a6.main-menu>li.menu-item>a {
+    padding-top: 29px;
+    padding-right: 0px;
+    padding-bottom: 30px;
+    padding-left: 0px;
+}
+
+@media (max-width:1299px) {
+    #header .wpb_custom_9d2f34050208c7bf0edcec2a5d75a8a6.main-menu>li.menu-item>a {
+        padding-top: 20px;
+        padding-right: 0px;
+        padding-bottom: 20px;
+        padding-left: 0px;
+    }
+}
+
+.wpb_custom_9d2f34050208c7bf0edcec2a5d75a8a6.menu-hover-underline>li.menu-item>a:before {
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+@media (max-width:1299px) {
+    .wpb_custom_9d2f34050208c7bf0edcec2a5d75a8a6.menu-hover-underline>li.menu-item>a:before {
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+}
+
+#header .wpb_custom_9d2f34050208c7bf0edcec2a5d75a8a6.main-menu>li.menu-item {
+    margin-top: 0px;
+    margin-right: 3.06vw;
+    margin-bottom: 0px;
+    margin-left: 0px;
+}
+
+@media (max-width:1299px) {
+    #header .wpb_custom_9d2f34050208c7bf0edcec2a5d75a8a6.main-menu>li.menu-item {
+        margin-top: 0px;
+        margin-right: 4vw;
+        margin-bottom: 0px;
+        margin-left: 0px;
+    }
+}
+
+#header .wpb_custom_f45ecb2a7bf8e6bbabd7c4014896157b form.searchform {
+    width: 603px;
+}
+
+@media (max-width:991px) {
+    #header .wpb_custom_f45ecb2a7bf8e6bbabd7c4014896157b form.searchform {
+        width: 100%;
+    }
+}
+
+#header .wpb_custom_3d2dda1bfd73a369fe990d1fbbc0a1c9 form.searchform {
+    width: 603px;
+}
+
+@media (max-width:991px) {
+    #header .wpb_custom_3d2dda1bfd73a369fe990d1fbbc0a1c9 form.searchform {
+        width: 100%;
+    }
+}
+
+.wpb_custom_c54e88c230eb6c189d52e0cbaa4d1bd6 .porto-u-sub-heading {
+    font-weight: 500;
+    line-height: 1.2em;
+}
+
+.wpb_custom_86c6a616ab73b88b61d22f4fe7a9b7b5 .porto-info-list-item i {
+    color: #999999;
+    font-size: 24px;
+}
+
+.wpb_custom_86c6a616ab73b88b61d22f4fe7a9b7b5 .porto-info-icon {
+    margin-right: 7px;
+}
+
+#header .wpb_custom_bc6c66f083c6a6659f49d46d4e9746ef .search-toggle {
+    font-size: 26px;
+}
+
+#header .wpb_custom_bc6c66f083c6a6659f49d46d4e9746ef .searchform input,
+#header .wpb_custom_bc6c66f083c6a6659f49d46d4e9746ef .searchform button {
+    height: 45px;
+    line-height: 45px;
+}
+
+#header .wpb_custom_bc6c66f083c6a6659f49d46d4e9746ef .searchform {
+    background-color: #f4f4f4;
+}
+
+#header .wpb_custom_bc6c66f083c6a6659f49d46d4e9746ef .searchform {
+    border-width: 0;
+}
+
+#header .wpb_custom_bc6c66f083c6a6659f49d46d4e9746ef.ssm-advanced-search-layout .searchform {
+    border-width: 0;
+}
+
+#header .wpb_custom_bc6c66f083c6a6659f49d46d4e9746ef .searchform input {
+    font-weight: 500;
+    letter-spacing: -0.025em;
+    font-size: 0.875rem;
+}
+
+#header .wpb_custom_bc6c66f083c6a6659f49d46d4e9746ef input::placeholder {
+    color: #777777;
+}
+
+#header .wpb_custom_bc6c66f083c6a6659f49d46d4e9746ef.searchform-popup .text,
+#header .wpb_custom_bc6c66f083c6a6659f49d46d4e9746ef.searchform-popup input {
+    width: 100%;
+}
+
+#header .wpb_custom_bc6c66f083c6a6659f49d46d4e9746ef input {
+    max-width: 100%;
+}
+
+#header .wpb_custom_bc6c66f083c6a6659f49d46d4e9746ef button {
+    font-size: 20px;
+    color: #777777;
+}
+
+.wpb_custom_ad15a1ea0bd96e2e106cb512e7aa25db .porto-info-list-item-desc {
+    font-weight: 600;
+    letter-spacing: -0.35px;
+}
+
+.wpb_custom_6b2bd5d304fe6de346036c64545ac10c .porto-sicon-title {
+    font-weight: 600;
+    font-size: 14px;
+    transition: color .3s;
+}
+
+.wpb_custom_6b2bd5d304fe6de346036c64545ac10c .porto-sicon-title:hover {
+    color: #36393d;
+}
+
+.wpb_custom_01dbe655d4a5944da6fc49fd7db9de18 .porto-sicon-title {
+    font-weight: 600;
+    font-size: 14px;
+    transition: color .3s;
+}
+
+.wpb_custom_01dbe655d4a5944da6fc49fd7db9de18 .porto-sicon-title:hover {
+    color: #36393d;
+}
+
+.wpb_custom_00ce81da3c0075b32c0b786012f67a32 span.hicon-label {
+    font-weight: 600;
+}
+
+#header .wpb_custom_00ce81da3c0075b32c0b786012f67a32 {
+    color: var(--porto-dark-color);
+}
+
+#header .wpb_custom_00ce81da3c0075b32c0b786012f67a32:hover {
+    color: #36393d;
+}
+
+.wpb_custom_00ce81da3c0075b32c0b786012f67a32 .compare-count {
+    color: rgba(255, 255, 255, 0.01);
+    background-color: rgba(255, 255, 255, 0.01);
+}
+
+.wpb_custom_768e3eb26ed829d7d87e45d06ae3b506 .porto-sicon-title {
+    font-weight: 600;
+    font-size: 14px;
+    transition: color .3s;
+}
+
+.wpb_custom_768e3eb26ed829d7d87e45d06ae3b506 .porto-sicon-title:hover {
+    color: #36393d;
+}
+
+.wpb_custom_8486c0c12fd57d57efc3ff67218355e2#mini-cart .minicart-icon {
+    color: var(--porto-dark-color);
+}
+
+.wpb_custom_8486c0c12fd57d57efc3ff67218355e2#mini-cart:hover .minicart-icon {
+    color: #36393d;
+}
+
+.wpb_custom_8486c0c12fd57d57efc3ff67218355e2#mini-cart .cart-items {
+    background-color: var(--porto-dark-color);
+}
+
+#header .wpb_custom_b0cca9a1d23c27cc288d70ce982ad8f1 {
+    color: var(--porto-dark-color);
+}
+
+#header .wpb_custom_b0cca9a1d23c27cc288d70ce982ad8f1:hover {
+    color: #36393d;
+}
+
+#header .wpb_custom_0ed5fe8b77e14b59afd18336329a76b3 {
+    color: var(--porto-dark-color);
+}
+
+#header .wpb_custom_0ed5fe8b77e14b59afd18336329a76b3:hover {
+    color: #36393d;
+}
+
+.wpb_custom_80e0c6b7a1433a03d409b0635fa1ec24#mini-cart .minicart-icon {
+    color: var(--porto-dark-color);
+}
+
+.wpb_custom_80e0c6b7a1433a03d409b0635fa1ec24#mini-cart:hover .minicart-icon {
+    color: #36393d;
+}
+
+.wpb_custom_80e0c6b7a1433a03d409b0635fa1ec24#mini-cart .cart-items {
+    background-color: var(--porto-dark-color);
+}
+
+#header .wpb_custom_9d2f34050208c7bf0edcec2a5d75a8a6.main-menu>li.menu-item>a {
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    text-transform: capitalize;
+    font-size: 15px;
+}
+
+#header .wpb_custom_9d2f34050208c7bf0edcec2a5d75a8a6.main-menu>li.menu-item>a {
+    color: var(--porto-dark-color);
+}
+
+#header .wpb_custom_9d2f34050208c7bf0edcec2a5d75a8a6.main-menu>li.menu-item:hover>a {
+    color: #36393d;
+}
+
+.wpb_custom_9d2f34050208c7bf0edcec2a5d75a8a6.menu-hover-line>li.menu-item>a:before {
+    background-color: #36393d;
+}
+
+#header .wpb_custom_9d2f34050208c7bf0edcec2a5d75a8a6.main-menu>li.menu-item:hover>a {
+    background-color: var(--porto-light-color);
+}
+
+#header .wpb_custom_9d2f34050208c7bf0edcec2a5d75a8a6 .porto-wide-sub-menu a,
+#header .wpb_custom_9d2f34050208c7bf0edcec2a5d75a8a6 .vc_custom_heading {
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    font-size: 0.875rem;
+}
+
+.wpb_custom_3372aa5bc1710cc6271b0fc21fb7be95.mobile-toggle {
+    padding-top: 0px !important;
+    padding-right: 20px !important;
+    padding-bottom: 0px !important;
+    padding-left: 0px !important;
+}
+
+#header .wpb_custom_f45ecb2a7bf8e6bbabd7c4014896157b .search-toggle {
+    font-size: 26px;
+}
+
+#header .wpb_custom_f45ecb2a7bf8e6bbabd7c4014896157b .searchform {
+    max-width: 100%;
+    border-width: 0;
+}
+
+#header .wpb_custom_f45ecb2a7bf8e6bbabd7c4014896157b .search-layout-advanced {
+    width: 100%;
+}
+
+#header .wpb_custom_f45ecb2a7bf8e6bbabd7c4014896157b input {
+    max-width: 100%;
+    max-width: 100%;
+}
+
+#header .wpb_custom_f45ecb2a7bf8e6bbabd7c4014896157b .searchform input,
+#header .wpb_custom_f45ecb2a7bf8e6bbabd7c4014896157b .searchform button {
+    height: 50px;
+    line-height: 50px;
+}
+
+#header .wpb_custom_f45ecb2a7bf8e6bbabd7c4014896157b .searchform {
+    background-color: #f4f4f4;
+}
+
+#header .wpb_custom_f45ecb2a7bf8e6bbabd7c4014896157b.ssm-advanced-search-layout .searchform {
+    border-width: 0;
+}
+
+#header .wpb_custom_f45ecb2a7bf8e6bbabd7c4014896157b .searchform input {
+    font-weight: 500;
+    letter-spacing: -0.025em;
+    font-size: 0.875rem;
+}
+
+#header .wpb_custom_f45ecb2a7bf8e6bbabd7c4014896157b input::placeholder {
+    color: #777777;
+}
+
+#header .wpb_custom_f45ecb2a7bf8e6bbabd7c4014896157b.searchform-popup .text,
+#header .wpb_custom_f45ecb2a7bf8e6bbabd7c4014896157b.searchform-popup input {
+    width: 100%;
+}
+
+#header .wpb_custom_f45ecb2a7bf8e6bbabd7c4014896157b button {
+    font-size: 20px;
+    color: #777777;
+}
+
+#header .wpb_custom_3d2dda1bfd73a369fe990d1fbbc0a1c9 .search-toggle {
+    font-size: 26px;
+}
+
+#header .wpb_custom_3d2dda1bfd73a369fe990d1fbbc0a1c9 .searchform {
+    max-width: 100%;
+    border-width: 0;
+}
+
+#header .wpb_custom_3d2dda1bfd73a369fe990d1fbbc0a1c9 .search-layout-advanced {
+    width: 100%;
+}
+
+#header .wpb_custom_3d2dda1bfd73a369fe990d1fbbc0a1c9 input {
+    max-width: 100%;
+    max-width: 100%;
+}
+
+#header .wpb_custom_3d2dda1bfd73a369fe990d1fbbc0a1c9 .searchform input,
+#header .wpb_custom_3d2dda1bfd73a369fe990d1fbbc0a1c9 .searchform button {
+    height: 40px;
+    line-height: 40px;
+}
+
+#header .wpb_custom_3d2dda1bfd73a369fe990d1fbbc0a1c9 .searchform {
+    background-color: #f4f4f4;
+}
+
+#header .wpb_custom_3d2dda1bfd73a369fe990d1fbbc0a1c9.ssm-advanced-search-layout .searchform {
+    border-width: 0;
+}
+
+#header .wpb_custom_3d2dda1bfd73a369fe990d1fbbc0a1c9 .searchform input {
+    font-weight: 500;
+    letter-spacing: -0.025em;
+    font-size: 0.875rem;
+}
+
+#header .wpb_custom_3d2dda1bfd73a369fe990d1fbbc0a1c9 input::placeholder {
+    color: #777777;
+}
+
+#header .wpb_custom_3d2dda1bfd73a369fe990d1fbbc0a1c9.searchform-popup .text,
+#header .wpb_custom_3d2dda1bfd73a369fe990d1fbbc0a1c9.searchform-popup input {
+    width: 100%;
+}
+
+#header .wpb_custom_3d2dda1bfd73a369fe990d1fbbc0a1c9 button {
+    font-size: 20px;
+    color: #777777;
+}
+
+.custom-cart .cart-head {
+    flex-direction: row-reverse;
+}
+
+#header .custom-menu.main-menu li.text-secondary a {
+    color: inherit;
+}
+
+.z-index-2 {
+    z-index: 2 !important;
+}
+
+.custom-navigation a:hover {
+    color: #36393D !important;
+}
+
+@media (min-width: 1600px) {
+    .d-xxl-hide {
+        display: none !important;
+    }
+
+    .d-xxl-show {
+        display: flex !important;
+    }
+
+    .custom-menu {
+        margin: 0 !important;
+    }
+}
+
+@media (max-width: 1799px) {
+    #header .custom-menu.main-menu>li.menu-item {
+        margin-right: 2.3vw;
+    }
+}
+
+@media (min-width: 992px) {
+    .w-lg-auto {
+        width: auto !important;
+    }
+}
+
+.header-wrapper {
+    z-index: 10;
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/css/part/flag.css?ver=7.7.0 ; media=all */
+@media all {
+    [class^=flag-] {
+        width: 16px;
+        height: 11px;
+        background: url(https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/images/flags.png) no-repeat;
+    }
+
+    .flag-fr {
+        background-position: -144px -44px;
+    }
+
+    .flag-us {
+        background-position: -160px -154px;
+    }
+}
+
+/*! CSS Used from: Embedded */
+.porto-u-55ca8359258f9a412be7e73af65d2aac.porto-u-heading {
+    text-align: center;
+}
+
+/*! CSS Used from: Embedded */
+.porto-info-listd5c115bf8b744363030c7a6afdd7147d i {
+    color: #999999;
+    font-size: 24px;
+}
+
+/*! CSS Used from: Embedded */
+.vc_custom_1725082477503 {
+    padding-top: 1.75rem !important;
+    padding-right: 2.2% !important;
+    padding-bottom: 1.45rem !important;
+    padding-left: 2.2% !important;
+}
+
+.vc_custom_1725079770757 {
+    padding-left: 0.35rem !important;
+}
+
+.vc_custom_1725079783205 {
+    padding-left: 1.3rem !important;
+}
+
+.vc_custom_1725082219117 {
+    padding-left: 2.8rem !important;
+}
+
+.vc_custom_1725082158749 {
+    padding-left: 1.8rem !important;
+}
+
+.vc_custom_1725078167666 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725081586658 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725078278121 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725081592826 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725078292641 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725081599761 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725845118282 {
+    margin-bottom: 0.6875rem !important;
+}
+
+.vc_custom_1725845201554 {
+    margin-bottom: 0.6875rem !important;
+}
+
+.vc_custom_1725845218747 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725080942781 {
+    margin-bottom: 0.625rem !important;
+}
+
+.vc_custom_1725081312435 {
+    margin-bottom: 5px !important;
+}
+
+.vc_custom_1725340956532 {
+    margin-bottom: 0px !important;
+}
+
+@media (max-width:1299px) {
+    .vc_custom_1725082219117 {
+        padding-left: 0px !important;
+    }
+}
+
+.wpb_custom_47104d92e91e9590b9f0267464c3455d.porto-u-heading .porto-u-main-heading>* {
+    font-size: 1rem;
+}
+
+.wpb_custom_47104d92e91e9590b9f0267464c3455d.porto-u-heading .porto-u-main-heading>* {
+    font-weight: 500;
+    letter-spacing: -0.03em;
+}
+
+.wpb_custom_a7732a4f885f5fa524eadad15f9666fd.btn.vc_btn3-icon-right:not(.vc_btn3-o-empty) .vc_btn3-icon {
+    padding-left: 0px;
+}
+
+/*! CSS Used from: Embedded */
+.porto-u-ad87e2eaf3f9c495180fe0156ddf3eb0.porto-u-heading {
+    text-align: left;
+}
+
+/*! CSS Used from: Embedded */
+.vc_custom_1725082477503 {
+    padding-top: 1.75rem !important;
+    padding-right: 2.2% !important;
+    padding-bottom: 1.45rem !important;
+    padding-left: 2.2% !important;
+}
+
+.vc_custom_1725079770757 {
+    padding-left: 0.35rem !important;
+}
+
+.vc_custom_1725079783205 {
+    padding-left: 1.3rem !important;
+}
+
+.vc_custom_1725082219117 {
+    padding-left: 2.8rem !important;
+}
+
+.vc_custom_1725082158749 {
+    padding-left: 1.8rem !important;
+}
+
+.vc_custom_1725082628145 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725083018690 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725083033402 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725083288282 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725083302289 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725083442098 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725845504224 {
+    margin-bottom: 0.6875rem !important;
+}
+
+.vc_custom_1725845581122 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725083498232 {
+    margin-bottom: 0.625rem !important;
+}
+
+.vc_custom_1725083504455 {
+    margin-bottom: 5px !important;
+}
+
+.vc_custom_1725340976953 {
+    margin-bottom: 0px !important;
+}
+
+@media (max-width:1299px) {
+    .vc_custom_1725082219117 {
+        padding-left: 0px !important;
+    }
+}
+
+.wpb_custom_47104d92e91e9590b9f0267464c3455d.porto-u-heading .porto-u-main-heading>* {
+    font-size: 1rem;
+}
+
+.wpb_custom_47104d92e91e9590b9f0267464c3455d.porto-u-heading .porto-u-main-heading>* {
+    font-weight: 500;
+    letter-spacing: -0.03em;
+}
+
+.wpb_custom_a7732a4f885f5fa524eadad15f9666fd.btn.vc_btn3-icon-right:not(.vc_btn3-o-empty) .vc_btn3-icon {
+    padding-left: 0px;
+}
+
+/*! CSS Used from: Embedded */
+.porto-u-ad87e2eaf3f9c495180fe0156ddf3eb0.porto-u-heading {
+    text-align: left;
+}
+
+/*! CSS Used from: Embedded */
+.vc_custom_1725086395349 {
+    margin-bottom: 0.6rem !important;
+    padding-top: 1.75rem !important;
+    padding-right: 2.2% !important;
+    padding-bottom: 1.45rem !important;
+    padding-left: 2.2% !important;
+}
+
+.vc_custom_1725085218029 {
+    padding-left: 0.35rem !important;
+}
+
+.vc_custom_1725085401958 {
+    padding-left: 1.3rem !important;
+}
+
+.vc_custom_1725082158749 {
+    padding-left: 1.8rem !important;
+}
+
+.vc_custom_1725084693907 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725085023491 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725085041028 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725085171146 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725845686692 {
+    margin-bottom: 0.6875rem !important;
+}
+
+.vc_custom_1725845700458 {
+    margin-bottom: 0.6875rem !important;
+}
+
+.vc_custom_1725845714763 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725085445151 {
+    margin-bottom: 0.625rem !important;
+}
+
+.vc_custom_1725085452716 {
+    margin-bottom: 5px !important;
+}
+
+.vc_custom_1725340999854 {
+    margin-bottom: 0px !important;
+}
+
+@media (max-width:1299px) {
+    .vc_custom_1725085401958 {
+        padding-left: 0px !important;
+    }
+}
+
+.wpb_custom_47104d92e91e9590b9f0267464c3455d.porto-u-heading .porto-u-main-heading>* {
+    font-size: 1rem;
+}
+
+.wpb_custom_47104d92e91e9590b9f0267464c3455d.porto-u-heading .porto-u-main-heading>* {
+    font-weight: 500;
+    letter-spacing: -0.03em;
+}
+
+.wpb_custom_a7732a4f885f5fa524eadad15f9666fd.btn.vc_btn3-icon-right:not(.vc_btn3-o-empty) .vc_btn3-icon {
+    padding-left: 0px;
+}
+
+/*! CSS Used from: Embedded */
+.porto-u-ad87e2eaf3f9c495180fe0156ddf3eb0.porto-u-heading {
+    text-align: left;
+}
+
+/*! CSS Used from: Embedded */
+.vc_custom_1725086346304 {
+    margin-bottom: 0.6rem !important;
+    padding-top: 1.75rem !important;
+    padding-right: 2.2% !important;
+    padding-bottom: 1.45rem !important;
+    padding-left: 2.2% !important;
+}
+
+.vc_custom_1725079770757 {
+    padding-left: 0.35rem !important;
+}
+
+.vc_custom_1725079783205 {
+    padding-left: 1.3rem !important;
+}
+
+.vc_custom_1725082219117 {
+    padding-left: 2.8rem !important;
+}
+
+.vc_custom_1725082158749 {
+    padding-left: 1.8rem !important;
+}
+
+.vc_custom_1725085575923 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725085746475 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725085763451 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725085907554 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725085933786 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725086065104 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725845747309 {
+    margin-bottom: 0.6875rem !important;
+}
+
+.vc_custom_1725845760215 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725086122255 {
+    margin-bottom: 0.625rem !important;
+}
+
+.vc_custom_1725086147101 {
+    margin-bottom: 5px !important;
+}
+
+.vc_custom_1725341021217 {
+    margin-bottom: 0px !important;
+}
+
+@media (max-width:1299px) {
+    .vc_custom_1725082219117 {
+        padding-left: 0px !important;
+    }
+}
+
+.wpb_custom_47104d92e91e9590b9f0267464c3455d.porto-u-heading .porto-u-main-heading>* {
+    font-size: 1rem;
+}
+
+.wpb_custom_47104d92e91e9590b9f0267464c3455d.porto-u-heading .porto-u-main-heading>* {
+    font-weight: 500;
+    letter-spacing: -0.03em;
+}
+
+.wpb_custom_a7732a4f885f5fa524eadad15f9666fd.btn.vc_btn3-icon-right:not(.vc_btn3-o-empty) .vc_btn3-icon {
+    padding-left: 0px;
+}
+
+/*! CSS Used from: Embedded */
+.porto-u-ad87e2eaf3f9c495180fe0156ddf3eb0.porto-u-heading {
+    text-align: left;
+}
+
+/*! CSS Used from: Embedded */
+.vc_custom_1725089453681 {
+    margin-bottom: 0.6rem !important;
+    padding-top: 1.75rem !important;
+    padding-right: 2.2% !important;
+    padding-bottom: 1.45rem !important;
+    padding-left: 2.2% !important;
+}
+
+.vc_custom_1725089444400 {
+    padding-left: 0.3rem !important;
+}
+
+.vc_custom_1725089303800 {
+    padding-left: 1.2rem !important;
+}
+
+.vc_custom_1725089289093 {
+    padding-left: 6.7% !important;
+}
+
+.vc_custom_1725088547675 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725088728916 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725088748940 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725088982436 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725845783636 {
+    margin-bottom: 0.6875rem !important;
+}
+
+.vc_custom_1725845795939 {
+    margin-bottom: 0px !important;
+}
+
+@media (max-width:1299px) {
+    .vc_custom_1725089303800 {
+        padding-left: 0px !important;
+    }
+}
+
+.mega-products .type-product .product-type-bhebrspace .bottom-cart.porto-tb-woo-link {
+    font-size: 13px !important;
+    line-height: 40px !important;
+}
+
+.mega-products .type-product .product-type-bhebrspace .product-image .yith-compare {
+    font-size: 18px !important;
+    line-height: 38px !important;
+}
+
+.mega-products .type-product .product-type-bhebrspace .porto-tb-wishlist a {
+    font-size: inherit !important;
+    line-height: 2.188rem !important;
+}
+
+.mega-products .type-product .add_to_wishlist {
+    transition: none !important;
+}
+
+.mega-products .type-product .product-type-bhebrspace .tb-meta-product_cat a {
+    font-size: inherit !important;
+    line-height: inherit !important;
+}
+
+/*! CSS Used from: Embedded */
+.porto-gb-846b77cd92add10d2f35a79805c23696 .tb-hover-content {
+    background-color: rgba(255, 255, 255, 0);
+}
+
+.porto-gb-5171a44973972c0557273a3e874bfce9 {
+    --add-to-wishlist-icon-color: #ffffff;
+}
+
+.porto-gb-5171a44973972c0557273a3e874bfce9:hover {
+    --add-to-wishlist-icon-color: #ffffff;
+}
+
+.porto-gb-94c1cf5a5d51875c5c47ee84f3e9b0fb:hover {
+    --add-to-wishlist-icon-color: #ffffff;
+}
+
+.porto-gb-7d80485fcba896425529bfa27669f5e0:hover {
+    --add-to-wishlist-icon-color: #ffffff;
+}
+
+.porto-gb-b9f5b5b4dc8c8337ab7920924bd38462:hover {
+    --add-to-wishlist-icon-color: #ffffff;
+}
+
+.porto-gb-efa10a03be582360f730083c85fbb2a2:hover {
+    --add-to-wishlist-icon-color: var(--porto-light-color);
+}
+
+.page-wrapper .porto-gb-7a586ccb9f17c27924eed07ad9c512fc {
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+.page-wrapper .porto-gb-5171a44973972c0557273a3e874bfce9 {
+    background-color: rgba(33, 37, 41, 1);
+    position: absolute;
+    z-index: 2;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+    height: 2.5rem;
+}
+
+.page-wrapper .porto-gb-5171a44973972c0557273a3e874bfce9:hover {
+    background-color: rgba(11, 12, 13, 1);
+    color: #ffffff;
+    opacity: 1;
+}
+
+.page-wrapper .porto-gb-5171a44973972c0557273a3e874bfce9 {
+    font-size: 13px;
+    --porto-fs: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    line-height: 2.5rem;
+    --porto-lh: 2.5rem;
+    letter-spacing: -.05em;
+    text-align: center;
+    color: #ffffff;
+}
+
+.page-wrapper .porto-gb-94c1cf5a5d51875c5c47ee84f3e9b0fb {
+    background-color: rgba(255, 255, 255, 1);
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: rgba(231, 231, 231, 1);
+    border-radius: 50% 50% 50% 50%;
+    position: absolute;
+    z-index: 2;
+    top: 10px;
+    right: 10px;
+    height: 2.5rem;
+    width: 2.5rem;
+}
+
+.page-wrapper .porto-gb-94c1cf5a5d51875c5c47ee84f3e9b0fb:hover {
+    background-color: rgba(33, 37, 41, 1);
+    color: #ffffff;
+    border-color: rgba(33, 37, 41, 1);
+}
+
+.porto-gb-94c1cf5a5d51875c5c47ee84f3e9b0fb {
+    font-size: 1.125rem;
+    --porto-fs: 1.125rem;
+    line-height: 2.375rem;
+    --porto-lh: 2.375rem;
+    text-align: center;
+}
+
+.page-wrapper .porto-gb-7d80485fcba896425529bfa27669f5e0 {
+    background-color: rgba(255, 255, 255, 1);
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: rgba(231, 231, 231, 1);
+    border-radius: 50% 50% 50% 50%;
+    position: absolute;
+    z-index: 2;
+    top: 10px;
+    right: 10px;
+    height: 2.5rem;
+    width: 2.5rem;
+}
+
+.page-wrapper .porto-gb-7d80485fcba896425529bfa27669f5e0:hover {
+    background-color: rgba(33, 37, 41, 1);
+    color: #ffffff;
+    border-color: rgba(33, 37, 41, 1);
+}
+
+.porto-gb-7d80485fcba896425529bfa27669f5e0 {
+    font-size: 1.125rem;
+    --porto-fs: 1.125rem;
+    line-height: 2.375rem;
+    --porto-lh: 2.375rem;
+    text-align: center;
+}
+
+.page-wrapper .porto-gb-b9f5b5b4dc8c8337ab7920924bd38462 {
+    background-color: rgba(255, 255, 255, 1);
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: rgba(231, 231, 231, 1);
+    border-radius: 50% 50% 50% 50%;
+    position: absolute;
+    z-index: 2;
+    top: 57px;
+    right: 10px;
+    height: 2.5rem;
+    width: 2.5rem;
+}
+
+.page-wrapper .porto-gb-b9f5b5b4dc8c8337ab7920924bd38462:hover {
+    background-color: rgba(33, 37, 41, 1);
+    color: #ffffff;
+    border-color: rgba(33, 37, 41, 1);
+}
+
+.porto-gb-b9f5b5b4dc8c8337ab7920924bd38462 {
+    font-size: 1.125rem;
+    --porto-fs: 1.125rem;
+    line-height: 2.375rem;
+    --porto-lh: 2.375rem;
+    text-align: center;
+}
+
+.page-wrapper .porto-gb-efa10a03be582360f730083c85fbb2a2 {
+    background-color: #ffffff;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #e7e7e7;
+    border-radius: 50% 50% 50% 50%;
+    position: absolute;
+    top: 104px;
+    right: 10px;
+    height: 2.5rem;
+    width: 2.5rem;
+}
+
+.page-wrapper .porto-gb-efa10a03be582360f730083c85fbb2a2:hover {
+    background-color: var(--porto-dark-color);
+    color: var(--porto-light-color);
+    border-color: var(--porto-dark-color);
+}
+
+.porto-gb-efa10a03be582360f730083c85fbb2a2 {
+    font-size: 1.125rem;
+    --porto-fs: 1.125rem;
+    line-height: 2.375rem;
+    --porto-lh: 2.375rem;
+    text-align: center;
+}
+
+.page-wrapper .porto-gb-639439ec3b076009baf097fd57042b98 {
+    padding-top: 14px;
+    padding-bottom: 7px;
+}
+
+.page-wrapper .porto-gb-0840f8197511b4738a069e669f51a0ea {
+    font-family: Poppins;
+    font-size: .625rem;
+    --porto-fs: .625rem;
+    text-transform: uppercase;
+    line-height: 1.9;
+    --porto-lh: 1.9;
+    letter-spacing: 0.005em;
+    text-align: left;
+    color: #999999;
+}
+
+.porto-gb-0840f8197511b4738a069e669f51a0ea a:hover {
+    color: #212529;
+}
+
+.page-wrapper .porto-gb-a30ed34e857692f66e101dec4d8f91bf {
+    margin-bottom: 8px;
+}
+
+.porto-gb-a30ed34e857692f66e101dec4d8f91bf {
+    font-family: Poppins;
+    font-size: .9375rem;
+    --porto-fs: .9375rem;
+    font-weight: 500;
+    line-height: 1.35;
+    --porto-lh: 1.35;
+    letter-spacing: -.025em;
+    text-align: left;
+}
+
+.porto-gb-a30ed34e857692f66e101dec4d8f91bf a:hover {
+    color: var(--porto-primary-color);
+}
+
+.page-wrapper .porto-gb-72b9d5bf1273e6a2fb0895a16c5026b5 {
+    margin-bottom: 11px;
+}
+
+.porto-gb-72b9d5bf1273e6a2fb0895a16c5026b5 .star-rating {
+    font-size: 13px;
+    --porto-fs: 13px;
+    letter-spacing: 0.5px;
+}
+
+.page-wrapper .porto-gb-2912d387e5f15729418c860985ee42ae {
+    margin-bottom: 0px;
+    width: 100%;
+}
+
+.porto-gb-2912d387e5f15729418c860985ee42ae .price {
+    font-family: Poppins;
+    font-size: 1.125rem;
+    --porto-fs: 1.125rem;
+    letter-spacing: -.05em;
+    text-align: left;
+}
+
+.product-type-bhebrspace .bottom-cart.porto-tb-addcart i {
+    font-size: 1.125rem;
+    vertical-align: middle;
+}
+
+.product-type-bhebrspace .add_to_wishlist {
+    width: 100%;
+}
+
+.product-type-bhebrspace .product-image .yith-compare {
+    font-size: 1.125rem;
+}
+
+@media (max-width: 767px) {
+    .product-type-bhebrspace .tb-hover-content {
+        opacity: 1 !important;
+    }
+}
+
+/*! CSS Used from: Embedded */
+.vc_custom_1725090838483 {
+    margin-bottom: 0.6rem !important;
+    padding-top: 1.75rem !important;
+    padding-right: 2.2% !important;
+    padding-bottom: 1.45rem !important;
+    padding-left: 2.2% !important;
+}
+
+.vc_custom_1725079770757 {
+    padding-left: 0.35rem !important;
+}
+
+.vc_custom_1725079783205 {
+    padding-left: 1.3rem !important;
+}
+
+.vc_custom_1725082219117 {
+    padding-left: 2.8rem !important;
+}
+
+.vc_custom_1725082158749 {
+    padding-left: 1.8rem !important;
+}
+
+.vc_custom_1725089774203 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725090043854 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725090074012 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725090294500 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725090317845 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725090651837 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725845814514 {
+    margin-bottom: 0.6875rem !important;
+}
+
+.vc_custom_1725846388499 {
+    margin-bottom: 0.6875rem !important;
+}
+
+.vc_custom_1725846376227 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725090728038 {
+    margin-bottom: 0.625rem !important;
+}
+
+.vc_custom_1725090760889 {
+    margin-bottom: 5px !important;
+}
+
+.vc_custom_1725341059710 {
+    margin-bottom: 0px !important;
+}
+
+@media (max-width:1299px) {
+    .vc_custom_1725082219117 {
+        padding-left: 0px !important;
+    }
+}
+
+.wpb_custom_47104d92e91e9590b9f0267464c3455d.porto-u-heading .porto-u-main-heading>* {
+    font-size: 1rem;
+}
+
+.wpb_custom_47104d92e91e9590b9f0267464c3455d.porto-u-heading .porto-u-main-heading>* {
+    font-weight: 500;
+    letter-spacing: -0.03em;
+}
+
+.wpb_custom_a7732a4f885f5fa524eadad15f9666fd.btn.vc_btn3-icon-right:not(.vc_btn3-o-empty) .vc_btn3-icon {
+    padding-left: 0px;
+}
+
+/*! CSS Used from: Embedded */
+.porto-u-ad87e2eaf3f9c495180fe0156ddf3eb0.porto-u-heading {
+    text-align: left;
+}
+
+/*! CSS Used from: Embedded */
+.vc_custom_1725125844932 {
+    margin-bottom: 0.6rem !important;
+    padding-top: 1.75rem !important;
+    padding-right: 2.2% !important;
+    padding-bottom: 1.45rem !important;
+    padding-left: 2.2% !important;
+}
+
+.vc_custom_1725079770757 {
+    padding-left: 0.35rem !important;
+}
+
+.vc_custom_1725079783205 {
+    padding-left: 1.3rem !important;
+}
+
+.vc_custom_1725082219117 {
+    padding-left: 2.8rem !important;
+}
+
+.vc_custom_1725082158749 {
+    padding-left: 1.8rem !important;
+}
+
+.vc_custom_1725093187206 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725093422341 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725093433005 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725125047196 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725125056818 {
+    margin-bottom: 1.1875rem !important;
+}
+
+.vc_custom_1725125176979 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725846100092 {
+    margin-bottom: 0.6875rem !important;
+}
+
+.vc_custom_1725846212493 {
+    margin-bottom: 0.6875rem !important;
+}
+
+.vc_custom_1725846168003 {
+    margin-bottom: 0px !important;
+}
+
+.vc_custom_1725125244349 {
+    margin-bottom: 0.625rem !important;
+}
+
+.vc_custom_1725125265597 {
+    margin-bottom: 5px !important;
+}
+
+.vc_custom_1725341085600 {
+    margin-bottom: 0px !important;
+}
+
+@media (max-width:1299px) {
+    .vc_custom_1725082219117 {
+        padding-left: 0px !important;
+    }
+}
+
+.wpb_custom_47104d92e91e9590b9f0267464c3455d.porto-u-heading .porto-u-main-heading>* {
+    font-size: 1rem;
+}
+
+.wpb_custom_47104d92e91e9590b9f0267464c3455d.porto-u-heading .porto-u-main-heading>* {
+    font-weight: 500;
+    letter-spacing: -0.03em;
+}
+
+.wpb_custom_a7732a4f885f5fa524eadad15f9666fd.btn.vc_btn3-icon-right:not(.vc_btn3-o-empty) .vc_btn3-icon {
+    padding-left: 0px;
+}
+
+/*! CSS Used from: Embedded */
+.porto-u-ad87e2eaf3f9c495180fe0156ddf3eb0.porto-u-heading {
+    text-align: left;
+}
+
+/*! CSS Used from: Embedded */
+.porto-gb-846b77cd92add10d2f35a79805c23696 .tb-hover-content {
+    background-color: rgba(255, 255, 255, 0);
+}
+
+.porto-gb-63a7583a464f6b91bac73169d7115314 {
+    --add-to-wishlist-icon-color: #ffffff;
+}
+
+.porto-gb-63a7583a464f6b91bac73169d7115314:hover {
+    --add-to-wishlist-icon-color: #ffffff;
+}
+
+.porto-gb-5485d1f66a243c8e48c70cdf801d3f4c:hover {
+    --add-to-wishlist-icon-color: #ffffff;
+}
+
+.porto-gb-eac00a151cfa8f969726b08f710193ca:hover {
+    --add-to-wishlist-icon-color: #ffffff;
+}
+
+.porto-gb-18a2797bcd2b7737b3934e99581d9795:hover {
+    --add-to-wishlist-icon-color: #ffffff;
+}
+
+.porto-gb-33877cefe632a3f262d39a82c1cc7624:hover {
+    --add-to-wishlist-icon-color: var(--porto-light-color);
+}
+
+.page-wrapper .porto-gb-42d1306dbef1c182b23b4035d62db0ff {
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+.page-wrapper .porto-gb-63a7583a464f6b91bac73169d7115314 {
+    background-color: rgba(33, 37, 41, 1);
+    position: absolute;
+    z-index: 2;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+    height: 2.8125rem;
+}
+
+.page-wrapper .porto-gb-63a7583a464f6b91bac73169d7115314:hover {
+    background-color: rgba(11, 12, 13, 1);
+    color: #ffffff;
+    opacity: 1;
+}
+
+.page-wrapper .porto-gb-63a7583a464f6b91bac73169d7115314 {
+    font-size: 13px;
+    --porto-fs: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    line-height: 2.8125rem;
+    --porto-lh: 2.8125rem;
+    letter-spacing: -.05em;
+    text-align: center;
+    color: #ffffff;
+}
+
+.page-wrapper .porto-gb-5485d1f66a243c8e48c70cdf801d3f4c {
+    background-color: rgba(255, 255, 255, 1);
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: rgba(231, 231, 231, 1);
+    border-radius: 50% 50% 50% 50%;
+    position: absolute;
+    z-index: 2;
+    top: 10px;
+    right: 10px;
+    height: 2.52rem;
+    width: 2.5rem;
+}
+
+.page-wrapper .porto-gb-5485d1f66a243c8e48c70cdf801d3f4c:hover {
+    background-color: rgba(33, 37, 41, 1);
+    color: #ffffff;
+    border-color: rgba(33, 37, 41, 1);
+}
+
+.porto-gb-5485d1f66a243c8e48c70cdf801d3f4c {
+    font-size: 1.125rem;
+    --porto-fs: 1.125rem;
+    line-height: 2.375rem;
+    --porto-lh: 2.375rem;
+    text-align: center;
+}
+
+.page-wrapper .porto-gb-03e1870aa5c158608ad9a513c27a46c7 {
+    padding-top: 0px;
+    padding-bottom: 0px;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 40px;
+}
+
+.page-wrapper .porto-gb-eac00a151cfa8f969726b08f710193ca {
+    background-color: rgba(255, 255, 255, 1);
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: rgba(231, 231, 231, 1);
+    border-radius: 50% 50% 50% 50%;
+    margin-bottom: 7px;
+    z-index: 2;
+    height: 2.5rem;
+    width: 2.5rem;
+}
+
+.page-wrapper .porto-gb-eac00a151cfa8f969726b08f710193ca:hover {
+    background-color: rgba(33, 37, 41, 1);
+    color: #ffffff;
+    border-color: rgba(33, 37, 41, 1);
+}
+
+.porto-gb-eac00a151cfa8f969726b08f710193ca {
+    font-size: 1.125rem;
+    --porto-fs: 1.125rem;
+    line-height: 2.375rem;
+    --porto-lh: 2.375rem;
+    text-align: center;
+}
+
+.page-wrapper .porto-gb-18a2797bcd2b7737b3934e99581d9795 {
+    background-color: rgba(255, 255, 255, 1);
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: rgba(231, 231, 231, 1);
+    border-radius: 50% 50% 50% 50%;
+    margin-bottom: 7px;
+    z-index: 2;
+    height: 2.5rem;
+    width: 2.5rem;
+}
+
+.page-wrapper .porto-gb-18a2797bcd2b7737b3934e99581d9795:hover {
+    background-color: rgba(33, 37, 41, 1);
+    color: #ffffff;
+    border-color: rgba(33, 37, 41, 1);
+}
+
+.porto-gb-18a2797bcd2b7737b3934e99581d9795 {
+    font-size: 1.125rem;
+    --porto-fs: 1.125rem;
+    line-height: 2.375rem;
+    --porto-lh: 2.375rem;
+    text-align: center;
+}
+
+.page-wrapper .porto-gb-33877cefe632a3f262d39a82c1cc7624 {
+    background-color: #ffffff;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #e7e7e7;
+    border-radius: 50% 50% 50% 50%;
+    position: relative;
+    height: 2.5rem;
+    width: 2.5rem;
+}
+
+.page-wrapper .porto-gb-33877cefe632a3f262d39a82c1cc7624:hover {
+    background-color: var(--porto-dark-color);
+    color: var(--porto-light-color);
+    border-color: var(--porto-dark-color);
+}
+
+.porto-gb-33877cefe632a3f262d39a82c1cc7624 {
+    font-size: 1.125rem;
+    --porto-fs: 1.125rem;
+    line-height: 2.375rem;
+    --porto-lh: 2.375rem;
+    text-align: center;
+}
+
+.page-wrapper .porto-gb-639439ec3b076009baf097fd57042b98 {
+    padding-top: 14px;
+    padding-bottom: 7px;
+}
+
+.page-wrapper .porto-gb-0840f8197511b4738a069e669f51a0ea {
+    font-family: Poppins;
+    font-size: .625rem;
+    --porto-fs: .625rem;
+    text-transform: uppercase;
+    line-height: 1.9;
+    --porto-lh: 1.9;
+    letter-spacing: 0.005em;
+    text-align: left;
+    color: #999999;
+}
+
+.porto-gb-0840f8197511b4738a069e669f51a0ea a:hover {
+    color: #212529;
+}
+
+.page-wrapper .porto-gb-a30ed34e857692f66e101dec4d8f91bf {
+    margin-bottom: 8px;
+}
+
+.porto-gb-a30ed34e857692f66e101dec4d8f91bf {
+    font-family: Poppins;
+    font-size: .9375rem;
+    --porto-fs: .9375rem;
+    font-weight: 500;
+    line-height: 1.35;
+    --porto-lh: 1.35;
+    letter-spacing: -.025em;
+    text-align: left;
+}
+
+.porto-gb-a30ed34e857692f66e101dec4d8f91bf a:hover {
+    color: var(--porto-primary-color);
+}
+
+.page-wrapper .porto-gb-72b9d5bf1273e6a2fb0895a16c5026b5 {
+    margin-bottom: 11px;
+}
+
+.porto-gb-72b9d5bf1273e6a2fb0895a16c5026b5 .star-rating {
+    font-size: 13px;
+    --porto-fs: 13px;
+    letter-spacing: 0.5px;
+}
+
+.page-wrapper .porto-gb-2912d387e5f15729418c860985ee42ae {
+    margin-bottom: 0px;
+    width: 100%;
+}
+
+.porto-gb-2912d387e5f15729418c860985ee42ae .price {
+    font-family: Poppins;
+    font-size: 1.125rem;
+    --porto-fs: 1.125rem;
+    letter-spacing: -.05em;
+    text-align: left;
+}
+
+.product-type-medium .bottom-cart.porto-tb-addcart i {
+    font-size: 1.125rem;
+    vertical-align: middle;
+}
+
+.product-type-medium .product-image .yith-compare {
+    font-size: 1.125rem;
+}
+
+.product-type-medium .product-image .yith-compare {
+    top: auto;
+    right: auto;
+}
+
+.product-type-medium .porto-tb-wishlist a {
+    width: 100%;
+}
+
+@media (max-width: 767px) {
+    .product-type-medium .tb-hover-content {
+        opacity: 1 !important;
+    }
+
+    .product-type-medium .price {
+        font-size: 1.1rem;
+    }
+}
+
+/*! CSS Used from: Embedded */
+.page-wrapper .porto-gb-605f8e792f69a28bcfefd2ae76adcbaf {
+    padding-top: 0px;
+    padding-bottom: 0px;
+    position: relative;
+}
+
+.page-wrapper .porto-gb-0e0790e70953a0c8a94aec13b5e7206e {
+    background-color: var(--porto-dark-color);
+    border-radius: 25px 25px 25px 25px;
+    margin-bottom: 0px;
+    position: absolute;
+    right: 7%;
+    bottom: 1.1rem;
+    left: 7%;
+}
+
+.page-wrapper .porto-gb-0e0790e70953a0c8a94aec13b5e7206e {
+    font-size: 0.875rem;
+    --porto-fs: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    line-height: 1.2;
+    --porto-lh: 1.2;
+    letter-spacing: 0.1em;
+    text-align: center;
+    color: var(--porto-light-color);
+}
+
+.category-type .link a {
+    display: block;
+    padding: 5.8% 5.4% 5.4% 5.4%;
+}
+
+.category-type .link:hover {
+    background-color: rgba(34, 37, 41, 0.95);
+}
+
+/*! CSS Used from: Embedded */
+.porto-gb-3add6580870e3e55f81e0b21911a4143 .tb-hover-content {
+    background-color: rgba(255, 255, 255, 0);
+}
+
+.porto-gb-eac00a151cfa8f969726b08f710193ca:hover {
+    --add-to-wishlist-icon-color: #ffffff;
+}
+
+.porto-gb-f74e2e282b5b21d08ae8b45abfee1929:hover {
+    --add-to-wishlist-icon-color: #ffffff;
+}
+
+.porto-gb-33877cefe632a3f262d39a82c1cc7624:hover {
+    --add-to-wishlist-icon-color: var(--porto-light-color);
+}
+
+.page-wrapper .porto-gb-c185c40a5890675b6a1721c6376f34d2 {
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+.page-wrapper .porto-gb-3447a6c624ebac062137c9b3f106b5b7 {
+    padding-top: 0px;
+    padding-bottom: 0px;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 2.5rem;
+}
+
+.page-wrapper .porto-gb-eac00a151cfa8f969726b08f710193ca {
+    background-color: rgba(255, 255, 255, 1);
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: rgba(231, 231, 231, 1);
+    border-radius: 50% 50% 50% 50%;
+    margin-bottom: 7px;
+    z-index: 2;
+    height: 2.5rem;
+    width: 2.5rem;
+}
+
+.page-wrapper .porto-gb-eac00a151cfa8f969726b08f710193ca:hover {
+    background-color: rgba(33, 37, 41, 1);
+    color: #ffffff;
+    border-color: rgba(33, 37, 41, 1);
+}
+
+.porto-gb-eac00a151cfa8f969726b08f710193ca {
+    font-size: 1.125rem;
+    --porto-fs: 1.125rem;
+    line-height: 2.375rem;
+    --porto-lh: 2.375rem;
+    text-align: center;
+}
+
+.page-wrapper .porto-gb-f74e2e282b5b21d08ae8b45abfee1929 {
+    background-color: rgba(255, 255, 255, 1);
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: rgba(231, 231, 231, 1);
+    border-radius: 50% 50% 50% 50%;
+    margin-bottom: 7px;
+    z-index: 2;
+    height: 2.5rem;
+    width: 2.5rem;
+}
+
+.page-wrapper .porto-gb-f74e2e282b5b21d08ae8b45abfee1929:hover {
+    background-color: rgba(33, 37, 41, 1);
+    color: #ffffff;
+    border-color: rgba(33, 37, 41, 1);
+}
+
+.porto-gb-f74e2e282b5b21d08ae8b45abfee1929 {
+    font-size: 1.125rem;
+    --porto-fs: 1.125rem;
+    line-height: 2.375rem;
+    --porto-lh: 2.375rem;
+    text-align: center;
+}
+
+.page-wrapper .porto-gb-33877cefe632a3f262d39a82c1cc7624 {
+    background-color: #ffffff;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #e7e7e7;
+    border-radius: 50% 50% 50% 50%;
+    position: relative;
+    height: 2.5rem;
+    width: 2.5rem;
+}
+
+.page-wrapper .porto-gb-33877cefe632a3f262d39a82c1cc7624:hover {
+    background-color: var(--porto-dark-color);
+    color: var(--porto-light-color);
+    border-color: var(--porto-dark-color);
+}
+
+.porto-gb-33877cefe632a3f262d39a82c1cc7624 {
+    font-size: 1.125rem;
+    --porto-fs: 1.125rem;
+    line-height: 2.375rem;
+    --porto-lh: 2.375rem;
+    text-align: center;
+}
+
+.page-wrapper .porto-gb-598e0101dcdcf88f4b9f420fab98b6d2 {
+    padding-top: 19px;
+    padding-bottom: 0px;
+}
+
+.page-wrapper .porto-gb-7fb8c8775d4b1142bc79074f154687a7 {
+    margin-bottom: 4px;
+}
+
+.page-wrapper .porto-gb-7fb8c8775d4b1142bc79074f154687a7 {
+    font-size: .75rem;
+    --porto-fs: .75rem;
+    text-transform: uppercase;
+    line-height: 1.4;
+    --porto-lh: 1.4;
+    text-align: left;
+    color: #999999;
+}
+
+.porto-gb-7fb8c8775d4b1142bc79074f154687a7 a:hover {
+    color: #212529;
+}
+
+.page-wrapper .porto-gb-69328c7c362bb99d3b17368997ce9211 {
+    margin-bottom: 11px;
+}
+
+.porto-gb-69328c7c362bb99d3b17368997ce9211 {
+    font-size: 1.375rem;
+    --porto-fs: 1.375rem;
+    font-weight: 500;
+    line-height: 1.2;
+    --porto-lh: 1.2;
+    letter-spacing: -.025em;
+    text-align: left;
+}
+
+.porto-gb-69328c7c362bb99d3b17368997ce9211 a:hover {
+    color: #0b0c0d;
+}
+
+.page-wrapper .porto-gb-425a759087068ba6d37841576b4f0eb9 {
+    margin-bottom: 6px;
+}
+
+.porto-gb-425a759087068ba6d37841576b4f0eb9 .star-rating {
+    font-size: 12px;
+    --porto-fs: 12px;
+    letter-spacing: 0.5px;
+}
+
+.page-wrapper .porto-gb-3de5a0506b32de6afbd1df86116ee9ff {
+    margin-bottom: 32px;
+    width: 100%;
+}
+
+.porto-gb-3de5a0506b32de6afbd1df86116ee9ff .price {
+    font-size: 1.625rem;
+    --porto-fs: 1.625rem;
+    letter-spacing: -.05em;
+    text-align: left;
+}
+
+.page-wrapper .porto-gb-24d2193320c9e5b46019fef78c72d19c {
+    padding: 0.95rem 1.3rem 0.95rem 1.3rem;
+}
+
+.porto-gb-24d2193320c9e5b46019fef78c72d19c {
+    font-size: 12px;
+    --porto-fs: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.porto-btn-sp-21px i {
+    margin-left: 21px;
+}
+
+.product-type-large .product-image .yith-compare {
+    font-size: 1.125rem;
+}
+
+.product-type-large .product-image .yith-compare {
+    top: auto;
+    right: auto;
+}
+
+.product-type-large .add_to_wishlist {
+    width: 100%;
+}
+
+@media (max-width: 767px) {
+    .product-type-large .tb-hover-content {
+        opacity: 1 !important;
+    }
+}
+
+/*! CSS Used from: Embedded */
+.page-wrapper .porto-gb-529a53b3d9245edc88ed4deb6e57ea9b {
+    background-color: #f2f1ef;
+}
+
+.custom-brand {
+    height: 100%;
+}
+
+.custom-brand .img-thumbnail {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3.15vw 1rem 3.25vw 1rem;
+    background-color: transparent;
+    height: 100%;
+}
+
+.custom-brand .img-thumbnail img {
+    width: auto;
+}
+
+/*! CSS Used from: Embedded */
+.porto-gb-3add6580870e3e55f81e0b21911a4143 .tb-hover-content {
+    background-color: rgba(255, 255, 255, 0);
+}
+
+.porto-gb-3451da7f057fad7794d11fb83a525a16:hover {
+    --add-to-wishlist-icon-color: #ffffff;
+}
+
+.porto-gb-f74e2e282b5b21d08ae8b45abfee1929:hover {
+    --add-to-wishlist-icon-color: #ffffff;
+}
+
+.porto-gb-08076603f49786149d635824ce9eaf74:hover {
+    --add-to-wishlist-icon-color: var(--porto-light-color);
+}
+
+.page-wrapper .porto-gb-47f19479fbe63bd6a4e48fb96b6afda5 {
+    padding: 3.75rem 8.34vw 2.5rem 8.34vw;
+}
+
+.page-wrapper .porto-gb-90a04a6a419a98ed29ed530d086f773a {
+    padding-top: 0px;
+    padding-bottom: 0px;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    width: 40px;
+}
+
+.page-wrapper .porto-gb-3451da7f057fad7794d11fb83a525a16 {
+    background-color: rgba(255, 255, 255, 1);
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: rgba(231, 231, 231, 1);
+    border-radius: 50% 50% 50% 50%;
+    margin-bottom: 7px;
+    z-index: 2;
+    height: 2.5rem;
+    width: 2.5rem;
+}
+
+.page-wrapper .porto-gb-3451da7f057fad7794d11fb83a525a16:hover {
+    background-color: rgba(33, 37, 41, 1);
+    color: #ffffff;
+    border-color: rgba(33, 37, 41, 1);
+}
+
+.porto-gb-3451da7f057fad7794d11fb83a525a16 {
+    font-size: 1.125rem;
+    --porto-fs: 1.125rem;
+    line-height: 2.375rem;
+    --porto-lh: 2.375rem;
+    text-align: center;
+}
+
+.page-wrapper .porto-gb-f74e2e282b5b21d08ae8b45abfee1929 {
+    background-color: rgba(255, 255, 255, 1);
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: rgba(231, 231, 231, 1);
+    border-radius: 50% 50% 50% 50%;
+    margin-bottom: 7px;
+    z-index: 2;
+    height: 2.5rem;
+    width: 2.5rem;
+}
+
+.page-wrapper .porto-gb-f74e2e282b5b21d08ae8b45abfee1929:hover {
+    background-color: rgba(33, 37, 41, 1);
+    color: #ffffff;
+    border-color: rgba(33, 37, 41, 1);
+}
+
+.porto-gb-f74e2e282b5b21d08ae8b45abfee1929 {
+    font-size: 1.125rem;
+    --porto-fs: 1.125rem;
+    line-height: 2.375rem;
+    --porto-lh: 2.375rem;
+    text-align: center;
+}
+
+.page-wrapper .porto-gb-08076603f49786149d635824ce9eaf74 {
+    background-color: #ffffff;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #e7e7e7;
+    border-radius: 50% 50% 50% 50%;
+    position: relative;
+    height: 2.5rem;
+    width: 2.5rem;
+}
+
+.page-wrapper .porto-gb-08076603f49786149d635824ce9eaf74:hover {
+    background-color: var(--porto-dark-color);
+    color: var(--porto-light-color);
+    border-color: var(--porto-dark-color);
+}
+
+.porto-gb-08076603f49786149d635824ce9eaf74 {
+    font-size: 1.125rem;
+    --porto-fs: 1.125rem;
+    line-height: 2.375rem;
+    --porto-lh: 2.375rem;
+    text-align: center;
+}
+
+.page-wrapper .porto-gb-a7f9ea446cd3c7a76faa3ea06e803cf7 {
+    padding-top: 12px;
+    padding-bottom: 0px;
+}
+
+.page-wrapper .porto-gb-778f830849cc81267786bcd0cd0bad0e {
+    margin-bottom: 4px;
+}
+
+.page-wrapper .porto-gb-778f830849cc81267786bcd0cd0bad0e {
+    font-size: .75rem;
+    --porto-fs: .75rem;
+    text-transform: uppercase;
+    line-height: 1.4;
+    --porto-lh: 1.4;
+    text-align: left;
+    color: #999999;
+}
+
+.porto-gb-778f830849cc81267786bcd0cd0bad0e a:hover {
+    color: #212529;
+}
+
+.page-wrapper .porto-gb-69328c7c362bb99d3b17368997ce9211 {
+    margin-bottom: 11px;
+}
+
+.porto-gb-69328c7c362bb99d3b17368997ce9211 {
+    font-size: 1.375rem;
+    --porto-fs: 1.375rem;
+    font-weight: 500;
+    line-height: 1.2;
+    --porto-lh: 1.2;
+    letter-spacing: -.025em;
+    text-align: left;
+}
+
+.porto-gb-69328c7c362bb99d3b17368997ce9211 a:hover {
+    color: #0b0c0d;
+}
+
+.page-wrapper .porto-gb-c2e3e9bf9a8b24f910966ee5d851a5c0 {
+    margin-bottom: 7px;
+}
+
+.porto-gb-c2e3e9bf9a8b24f910966ee5d851a5c0 .star-rating {
+    font-size: 12px;
+    --porto-fs: 12px;
+    letter-spacing: 0.5px;
+}
+
+.page-wrapper .porto-gb-988010755c8758050b143ef92a000c45 {
+    margin-bottom: 21px;
+    width: 100%;
+}
+
+.porto-gb-988010755c8758050b143ef92a000c45 .price {
+    font-size: 1.625rem;
+    --porto-fs: 1.625rem;
+    letter-spacing: -.05em;
+    text-align: left;
+}
+
+.page-wrapper .porto-gb-fc85949f93c89f4e16336481a669124e {
+    padding: 0.95rem 1.3rem 0.95rem 1.3rem;
+}
+
+.porto-gb-fc85949f93c89f4e16336481a669124e {
+    font-size: 12px;
+    --porto-fs: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.porto-btn-sp-5-375rem i {
+    margin-left: 5.375rem;
+}
+
+.product-type-large-with-bg .product-image .yith-compare {
+    font-size: 1.125rem;
+}
+
+.product-type-large-with-bg .product-image .yith-compare {
+    top: auto;
+    right: auto;
+}
+
+.product-type-large-with-bg .add_to_wishlist {
+    width: 100%;
+}
+
+.product-type-large-with-bg .img-thumbnail,
+.product-type-large-with-bg .product-image {
+    background-color: transparent;
+    border: none;
+}
+
+@media (min-width: 992px) {
+    .product-type-large-with-bg .product-actions {
+        top: 15px;
+        right: 15px;
+    }
+}
+
+@media (max-width: 991px) {
+    .product-type-large-with-bg .post-title {
+        font-size: 1.2rem;
+    }
+
+    @media (max-width: 767px) {
+        .product-type-large-with-bg .tb-hover-content {
+            opacity: 1 !important;
+        }
+    }
+
+    @media (max-width: 575px) {
+        .type-product .product-type-large-with-bg {
+            padding-top: 2.45rem;
+            padding-bottom: 1.2rem;
+        }
+
+        .product-type-large-with-bg .price {
+            font-size: 1.1rem;
+        }
+    }
+}
+
+/*! CSS Used from: Embedded */
+.vc_custom_1724979184922 {
+    padding-top: 3.9rem !important;
+    padding-bottom: 4.2rem !important;
+    background-color: #F0EBE2 !important;
+}
+
+.vc_custom_1724979365980 {
+    padding-bottom: 1.85rem !important;
+}
+
+.vc_custom_1720822729906 {
+    margin-top: 6px !important;
+    margin-bottom: 26px !important;
+}
+
+.vc_custom_1725300178052 {
+    margin-bottom: 8px !important;
+}
+
+.vc_custom_1720819500774 {
+    margin-bottom: 28px !important;
+}
+
+.vc_custom_1720822295034 {
+    margin-top: 0.6rem !important;
+}
+
+.vc_custom_1720818453541 {
+    margin-bottom: 21px !important;
+}
+
+.vc_custom_1720818446045 {
+    margin-bottom: 21px !important;
+}
+
+.vc_custom_1720818674654 {
+    margin-bottom: 21px !important;
+}
+
+@media (max-width:991px) {
+    .vc_custom_1724979184922 {
+        padding-top: 3.5rem !important;
+        padding-bottom: 3.4rem !important;
+    }
+}
+
+@media (max-width:991px) {
+    .vc_custom_1724979365980 {
+        padding-bottom: 1.0625rem !important;
+    }
+}
+
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65 input[type="email"] {
+    height: 3.125rem;
+}
+
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65 button,
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65 .btn {
+    height: 3.125rem;
+}
+
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65 button,
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65 .btn {
+    padding-top: 0.95rem;
+    padding-right: 1.3rem;
+    padding-bottom: 0.95rem;
+    padding-left: 1.3rem;
+}
+
+.wpb_custom_504087827e96bbfbe6405670f67e439f>.wpb_wrapper>* {
+    font-weight: 500;
+    font-size: 14px;
+    color: #555555;
+}
+
+.wpb_custom_9394e9a4e66e33fa3d7f685fe969cbac a {
+    font-size: 20px;
+    margin-right: 4px;
+    border-radius: 50%;
+}
+
+.wpb_custom_9394e9a4e66e33fa3d7f685fe969cbac.share-links a:not(:hover) {
+    color: var(--porto-dark-color);
+    background-color: var(--porto-tertiary-color);
+}
+
+.wpb_custom_9394e9a4e66e33fa3d7f685fe969cbac a:hover {
+    color: var(--porto-secondary-color);
+    background-color: var(--porto-tertiary-color);
+}
+
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65,
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65 input {
+    font-weight: 500;
+}
+
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65 input[type="email"],
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65 .form-control {
+    font-size: 13px;
+    color: rgba(85, 85, 85, 0.5);
+}
+
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65 input[type="email"]::placeholder,
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65 .form-control::placeholder {
+    color: rgba(85, 85, 85, 0.5);
+}
+
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65 input,
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65 .form-control {
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65 input[type="email"],
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65 .form-control {
+    padding-top: 8px;
+    padding-right: 12px;
+    padding-bottom: 8px;
+    padding-left: 21px;
+}
+
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65 button,
+.wpb_custom_f0c4deaf2134ceb5728496d18c7e0b65 .btn {
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-size: 12px;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+
+.wpb_custom_11879fb488dd2b4c08b56eb0a00b6361>.wpb_wrapper>* {
+    font-weight: 500;
+    letter-spacing: -0.009em;
+    font-size: 13px;
+    color: #555555;
+}
+
+.wpb_custom_87168bfd3593c00ae4a901328a099a8e>.wpb_wrapper>* {
+    font-weight: 500;
+    letter-spacing: 0.005em;
+    font-size: 14px;
+    color: #555555;
+}
+
+.custom-form i {
+    margin: 0 0 0 23px;
+    font-size: 13px;
+}
+
+.custom-form .wpcf7 form .wpcf7-response-output {
+    margin-top: 8px;
+}
+
+.custom-payments .payment-icons .payment-icon {
+    margin: 0 3px 5px;
+    font-size: 46px;
+    filter: none;
+    background-color: #ded9d1;
+    border-radius: 0;
+}
+
+.custom-social-icons {
+    margin: 0 0 23px -12px;
+}
+
+#footer a:hover {
+    color: #36393d !important;
+}
+
+@media (max-width: 767px) {
+    .order-lg-last {
+        order: 12;
+    }
+}
+
+/*! CSS Used from: Embedded */
+[data-wpr-lazyrender] {
+    content-visibility: unset;
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-includes/js/mediaelement/mediaelementplayer-legacy.min.css ; media=all */
+@media all {
+    .mejs-offscreen {
+        border: 0;
+        clip: rect(1px, 1px, 1px, 1px);
+        -webkit-clip-path: inset(50%);
+        clip-path: inset(50%);
+        height: 1px;
+        margin: -1px;
+        overflow: hidden;
+        padding: 0;
+        position: absolute;
+        width: 1px;
+        word-wrap: normal;
+    }
+
+    .mejs-container {
+        background: #000;
+        font-family: Helvetica, Arial, serif;
+        position: relative;
+        text-align: left;
+        text-indent: 0;
+        vertical-align: top;
+    }
+
+    .mejs-container,
+    .mejs-container * {
+        box-sizing: border-box;
+    }
+
+    .mejs-container:focus {
+        outline: none;
+    }
+
+    .mejs-mediaelement {
+        left: 0;
+        position: absolute;
+        top: 0;
+    }
+
+    .mejs-mediaelement {
+        height: 100%;
+        width: 100%;
+        z-index: 0;
+    }
+
+    .mejs-poster {
+        background-position: 50% 50%;
+        background-repeat: no-repeat;
+        background-size: cover;
+        left: 0;
+        position: absolute;
+        top: 0;
+        z-index: 1;
+    }
+
+    .mejs-overlay {
+        -webkit-box-align: center;
+        -webkit-align-items: center;
+        -ms-flex-align: center;
+        align-items: center;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: center;
+        -webkit-justify-content: center;
+        -ms-flex-pack: center;
+        justify-content: center;
+        left: 0;
+        position: absolute;
+        top: 0;
+    }
+
+    .mejs-layer {
+        z-index: 1;
+    }
+
+    .mejs-overlay-play {
+        cursor: pointer;
+    }
+
+    .mejs-overlay-button {
+        background: url(https://www.portotheme.com/wordpress/porto/shop49/wp-includes/js/mediaelement/mejs-controls.svg) no-repeat;
+        background-position: 0 -39px;
+        height: 80px;
+        width: 80px;
+    }
+
+    .mejs-overlay:hover>.mejs-overlay-button {
+        background-position: -80px -39px;
+    }
+
+    .mejs-overlay-loading {
+        height: 80px;
+        width: 80px;
+    }
+
+    .mejs-overlay-loading-bg-img {
+        -webkit-animation: a 1s linear infinite;
+        animation: a 1s linear infinite;
+        background: transparent url(https://www.portotheme.com/wordpress/porto/shop49/wp-includes/js/mediaelement/mejs-controls.svg) -160px -40px no-repeat;
+        display: block;
+        height: 80px;
+        width: 80px;
+        z-index: 1;
+    }
+
+    .mejs-controls {
+        bottom: 0;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        height: 40px;
+        left: 0;
+        list-style-type: none;
+        margin: 0;
+        padding: 0 10px;
+        position: absolute;
+        width: 100%;
+        z-index: 3;
+    }
+
+    .mejs-controls:not([style*="display: none"]) {
+        background: rgba(255, 0, 0, .7);
+        background: -webkit-linear-gradient(transparent, rgba(0, 0, 0, .35));
+        background: linear-gradient(transparent, rgba(0, 0, 0, .35));
+    }
+
+    .mejs-button,
+    .mejs-time,
+    .mejs-time-rail {
+        font-size: 10px;
+        height: 40px;
+        line-height: 10px;
+        margin: 0;
+        width: 32px;
+    }
+
+    .mejs-button>button {
+        background: transparent url(https://www.portotheme.com/wordpress/porto/shop49/wp-includes/js/mediaelement/mejs-controls.svg);
+        border: 0;
+        cursor: pointer;
+        display: block;
+        font-size: 0;
+        height: 20px;
+        line-height: 0;
+        margin: 10px 6px;
+        overflow: hidden;
+        padding: 0;
+        position: absolute;
+        text-decoration: none;
+        width: 20px;
+    }
+
+    .mejs-button>button:focus {
+        outline: 1px dotted #999;
+    }
+
+    .mejs-container-keyboard-inactive [role=slider],
+    .mejs-container-keyboard-inactive [role=slider]:focus,
+    .mejs-container-keyboard-inactive a,
+    .mejs-container-keyboard-inactive a:focus,
+    .mejs-container-keyboard-inactive button,
+    .mejs-container-keyboard-inactive button:focus {
+        outline: 0;
+    }
+
+    .mejs-time {
+        box-sizing: content-box;
+        color: #fff;
+        font-size: 11px;
+        font-weight: 700;
+        height: 24px;
+        overflow: hidden;
+        padding: 16px 6px 0;
+        text-align: center;
+        width: auto;
+    }
+
+    .mejs-play>button {
+        background-position: 0 0;
+    }
+
+    .mejs-time-rail {
+        direction: ltr;
+        -webkit-box-flex: 1;
+        -webkit-flex-grow: 1;
+        -ms-flex-positive: 1;
+        flex-grow: 1;
+        height: 40px;
+        margin: 0 10px;
+        padding-top: 10px;
+        position: relative;
+    }
+
+    .mejs-time-buffering,
+    .mejs-time-current,
+    .mejs-time-float,
+    .mejs-time-float-corner,
+    .mejs-time-float-current,
+    .mejs-time-hovered,
+    .mejs-time-loaded,
+    .mejs-time-total {
+        border-radius: 2px;
+        cursor: pointer;
+        display: block;
+        height: 10px;
+        position: absolute;
+    }
+
+    .mejs-time-total {
+        background: hsla(0, 0%, 100%, .3);
+        margin: 5px 0 0;
+        width: 100%;
+    }
+
+    .mejs-time-buffering {
+        -webkit-animation: b 2s linear infinite;
+        animation: b 2s linear infinite;
+        background: -webkit-linear-gradient(135deg, hsla(0, 0%, 100%, .4) 25%, transparent 0, transparent 50%, hsla(0, 0%, 100%, .4) 0, hsla(0, 0%, 100%, .4) 75%, transparent 0, transparent);
+        background: linear-gradient(-45deg, hsla(0, 0%, 100%, .4) 25%, transparent 0, transparent 50%, hsla(0, 0%, 100%, .4) 0, hsla(0, 0%, 100%, .4) 75%, transparent 0, transparent);
+        background-size: 15px 15px;
+        width: 100%;
+    }
+
+    .mejs-time-loaded {
+        background: hsla(0, 0%, 100%, .3);
+    }
+
+    .mejs-time-current,
+    .mejs-time-handle-content {
+        background: hsla(0, 0%, 100%, .9);
+    }
+
+    .mejs-time-hovered {
+        background: hsla(0, 0%, 100%, .5);
+        z-index: 10;
+    }
+
+    .mejs-time-buffering,
+    .mejs-time-current,
+    .mejs-time-hovered,
+    .mejs-time-loaded {
+        left: 0;
+        -webkit-transform: scaleX(0);
+        -ms-transform: scaleX(0);
+        transform: scaleX(0);
+        -webkit-transform-origin: 0 0;
+        -ms-transform-origin: 0 0;
+        transform-origin: 0 0;
+        -webkit-transition: all .15s ease-in;
+        transition: all .15s ease-in;
+        width: 100%;
+    }
+
+    .mejs-time-buffering {
+        -webkit-transform: scaleX(1);
+        -ms-transform: scaleX(1);
+        transform: scaleX(1);
+    }
+
+    .mejs-time-hovered {
+        -webkit-transition: height .1s cubic-bezier(.44, 0, 1, 1);
+        transition: height .1s cubic-bezier(.44, 0, 1, 1);
+    }
+
+    .mejs-time-hovered.no-hover {
+        -webkit-transform: scaleX(0) !important;
+        -ms-transform: scaleX(0) !important;
+        transform: scaleX(0) !important;
+    }
+
+    .mejs-time-handle,
+    .mejs-time-handle-content {
+        border: 4px solid transparent;
+        cursor: pointer;
+        left: 0;
+        position: absolute;
+        -webkit-transform: translateX(0);
+        -ms-transform: translateX(0);
+        transform: translateX(0);
+        z-index: 11;
+    }
+
+    .mejs-time-handle-content {
+        border: 4px solid hsla(0, 0%, 100%, .9);
+        border-radius: 50%;
+        height: 10px;
+        left: -7px;
+        top: -4px;
+        -webkit-transform: scale(0);
+        -ms-transform: scale(0);
+        transform: scale(0);
+        width: 10px;
+    }
+
+    .mejs-time-rail .mejs-time-handle-content:active,
+    .mejs-time-rail .mejs-time-handle-content:focus,
+    .mejs-time-rail:hover .mejs-time-handle-content {
+        -webkit-transform: scale(1);
+        -ms-transform: scale(1);
+        transform: scale(1);
+    }
+
+    .mejs-time-float {
+        background: #eee;
+        border: 1px solid #333;
+        bottom: 100%;
+        color: #111;
+        display: none;
+        height: 17px;
+        margin-bottom: 9px;
+        position: absolute;
+        text-align: center;
+        -webkit-transform: translateX(-50%);
+        -ms-transform: translateX(-50%);
+        transform: translateX(-50%);
+        width: 36px;
+    }
+
+    .mejs-time-float-current {
+        display: block;
+        left: 0;
+        margin: 2px;
+        text-align: center;
+        width: 30px;
+    }
+
+    .mejs-time-float-corner {
+        border: 5px solid #eee;
+        border-color: #eee transparent transparent;
+        border-radius: 0;
+        display: block;
+        height: 0;
+        left: 50%;
+        line-height: 0;
+        position: absolute;
+        top: 100%;
+        -webkit-transform: translateX(-50%);
+        -ms-transform: translateX(-50%);
+        transform: translateX(-50%);
+        width: 0;
+    }
+
+    .mejs-fullscreen-button>button {
+        background-position: -80px 0;
+    }
+
+    .mejs-mute>button {
+        background-position: -60px 0;
+    }
+
+    .mejs-volume-button {
+        position: relative;
+    }
+
+    .mejs-volume-button>.mejs-volume-slider {
+        -webkit-backface-visibility: hidden;
+        background: rgba(50, 50, 50, .7);
+        border-radius: 0;
+        bottom: 100%;
+        display: none;
+        height: 115px;
+        left: 50%;
+        margin: 0;
+        position: absolute;
+        -webkit-transform: translateX(-50%);
+        -ms-transform: translateX(-50%);
+        transform: translateX(-50%);
+        width: 25px;
+        z-index: 1;
+    }
+
+    .mejs-volume-button:hover {
+        border-radius: 0 0 4px 4px;
+    }
+
+    .mejs-volume-total {
+        background: hsla(0, 0%, 100%, .5);
+        height: 100px;
+        left: 50%;
+        margin: 0;
+        position: absolute;
+        top: 8px;
+        -webkit-transform: translateX(-50%);
+        -ms-transform: translateX(-50%);
+        transform: translateX(-50%);
+        width: 2px;
+    }
+
+    .mejs-volume-current {
+        left: 0;
+        margin: 0;
+        width: 100%;
+    }
+
+    .mejs-volume-current,
+    .mejs-volume-handle {
+        background: hsla(0, 0%, 100%, .9);
+        position: absolute;
+    }
+
+    .mejs-volume-handle {
+        border-radius: 1px;
+        cursor: ns-resize;
+        height: 6px;
+        left: 50%;
+        -webkit-transform: translateX(-50%);
+        -ms-transform: translateX(-50%);
+        transform: translateX(-50%);
+        width: 16px;
+    }
+
+    .mejs-overlay-error {
+        position: relative;
+    }
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-includes/js/mediaelement/wp-mediaelement.min.css ; media=all */
+@media all {
+    .mejs-container {
+        clear: both;
+        max-width: 100%;
+    }
+
+    .mejs-container * {
+        font-family: Helvetica, Arial;
+    }
+
+    .mejs-container,
+    .mejs-container .mejs-controls {
+        background: #222;
+    }
+
+    .mejs-time {
+        font-weight: 400;
+        word-wrap: normal;
+    }
+
+    .mejs-controls .mejs-time-rail .mejs-time-loaded {
+        background: #fff;
+    }
+
+    .mejs-controls .mejs-time-rail .mejs-time-current {
+        background: #0073aa;
+    }
+
+    .mejs-controls .mejs-time-rail .mejs-time-total {
+        background: rgba(255, 255, 255, .33);
+    }
+
+    .mejs-controls .mejs-time-rail span {
+        border-radius: 0;
+    }
+
+    .mejs-overlay-loading {
+        background: 0 0;
+    }
+
+    .mejs-controls button:hover {
+        border: none;
+        -webkit-box-shadow: none;
+        box-shadow: none;
+    }
+
+    .wp-video {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .wp-video-shortcode video,
+    video.wp-video-shortcode {
+        max-width: 100%;
+        display: inline-block;
+    }
+}
+
+/*! CSS Used from: https://www.portotheme.com/wordpress/porto/shop49/wp-content/plugins/contact-form-7/includes/css/styles.css ; media=all */
+@media all {
+    .wpcf7 .screen-reader-response {
+        position: absolute;
+        overflow: hidden;
+        clip: rect(1px, 1px, 1px, 1px);
+        clip-path: inset(50%);
+        height: 1px;
+        width: 1px;
+        margin: -1px;
+        padding: 0;
+        border: 0;
+        word-wrap: normal !important;
+    }
+
+    .wpcf7 form .wpcf7-response-output {
+        margin: 2em 0.5em 1em;
+        padding: 0.2em 1em;
+        border: 2px solid #00a0d2;
+    }
+
+    .wpcf7 form.init .wpcf7-response-output {
+        display: none;
+    }
+
+    .wpcf7-form-control-wrap {
+        position: relative;
+    }
+
+    .wpcf7 input[type="email"] {
+        direction: ltr;
+    }
+}
+
+/*! CSS Used keyframes */
+@keyframes arrowFadeInDown {
+    0% {
+        opacity: 0.8;
+        transform: translateY(-10px) rotate(-45deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) rotate(-45deg);
+    }
+}
+
+@keyframes menuFadeInDown {
+    0% {
+        opacity: 0.8;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes zooming {
+    0% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(2);
+    }
+}
+
+@-webkit-keyframes a {
+    to {
+        -webkit-transform: rotate(1turn);
+        transform: rotate(1turn);
+    }
+}
+
+@keyframes a {
+    to {
+        -webkit-transform: rotate(1turn);
+        transform: rotate(1turn);
+    }
+}
+
+@-webkit-keyframes b {
+    0% {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: 30px 0;
+    }
+}
+
+@keyframes b {
+    0% {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: 30px 0;
+    }
+}
+
+/*! CSS Used fontfaces */
+@font-face {
+    font-family: "Font Awesome 6 Free";
+    font-style: normal;
+    font-weight: 400;
+    font-display: block;
+    src: url("https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/fonts/fontawesome_optimized/fa-regular-400.woff2") format("woff2"), url("https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/fonts/fontawesome_optimized/fa-regular-400.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Font Awesome 6 Free";
+    font-style: normal;
+    font-weight: 900;
+    font-display: block;
+    src: url("https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/fonts/fontawesome_optimized/fa-solid-900.woff2") format("woff2"), url("https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/fonts/fontawesome_optimized/fa-solid-900.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Simple-Line-Icons";
+    font-weight: normal;
+    font-display: swap;
+    src: url("https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/fonts/Simple-Line-Icons/Simple-Line-Icons.eot");
+    src: url("https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/fonts/Simple-Line-Icons/Simple-Line-Icons.eot?#iefix") format("embedded-opentype"), url("https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/fonts/Simple-Line-Icons/Simple-Line-Icons.woff2") format("woff2"), url("https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/fonts/Simple-Line-Icons/Simple-Line-Icons.ttf") format("truetype"), url("https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/fonts/Simple-Line-Icons/Simple-Line-Icons.woff") format("woff"), url("https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/fonts/Simple-Line-Icons/Simple-Line-Icons.svg#Simple-Line-Icons") format("svg");
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "porto";
+    src: url("https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/fonts/porto-font/porto.eot");
+    src: url("https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/fonts/porto-font/porto.eot?#iefix") format("embedded-opentype"), url("https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/fonts/porto-font/porto.woff2") format("woff2"), url("https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/fonts/porto-font/porto.woff") format("woff"), url("https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/fonts/porto-font/porto.ttf") format("truetype"), url("https://www.portotheme.com/wordpress/porto/shop49/wp-content/themes/porto/fonts/porto-font/porto.svg#porto") format("svg");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJbecmNE.woff2) format('woff2');
+    unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJnecmNE.woff2) format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfecg.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z11lFc-K.woff2) format('woff2');
+    unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1JlFc-K.woff2) format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z11lFc-K.woff2) format('woff2');
+    unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1JlFc-K.woff2) format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z11lFc-K.woff2) format('woff2');
+    unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1JlFc-K.woff2) format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
